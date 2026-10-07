@@ -10,6 +10,7 @@ import PricingSection from "@/components/sections/PricingSection";
 import TestimonialsSection from "@/components/sections/TestimonialsSection";
 import FAQSection from "@/components/sections/FAQSection";
 import CTASection from "@/components/sections/CTASection";
+import PartnersSection from "@/components/sections/PartnersSection";
 
 const ProcessStepSection = dynamic(
   () => import("@/components/sections/ProcessStepSection"),
@@ -77,6 +78,7 @@ export default function Home() {
         <TestimonialsSection />
         <FAQSection />
         <CTASection />
+        <PartnersSection />
       </main>
       <Footer />
     </>

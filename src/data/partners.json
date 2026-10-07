@@ -1,0 +1,50 @@
+[
+  {
+    "id": "websimple",
+    "name": "WebSimple",
+    "url": "https://websimple.ar",
+    "logo": "/partners/websimple.svg",
+    "wordmark": true,
+    "description": {
+      "es": "Diseño web, tiendas online y SEO para pymes de Argentina, Uruguay y México.",
+      "en": "Web design, online stores and SEO for small businesses in Latin America.",
+      "pt": "Design de sites, lojas virtuais e SEO para pequenas empresas da América Latina."
+    }
+  },
+  {
+    "id": "dealdex",
+    "name": "DealDex",
+    "url": "https://dealdex.app",
+    "logo": "/partners/dealdex.svg",
+    "wordmark": false,
+    "description": {
+      "es": "Prospección B2B: negocios de Google Maps con emails, teléfonos y contacto con IA.",
+      "en": "B2B prospecting: Google Maps businesses with emails, phones and AI outreach.",
+      "pt": "Prospecção B2B: empresas do Google Maps com e-mails, telefones e contato com IA."
+    }
+  },
+  {
+    "id": "facturo",
+    "name": "Facturo",
+    "url": "https://facturo.ar",
+    "logo": "/partners/facturo.svg",
+    "wordmark": false,
+    "description": {
+      "es": "Facturación electrónica con ARCA para freelancers, monotributistas y agencias.",
+      "en": "E-invoicing with Argentina's tax agency (ARCA) for freelancers and agencies.",
+      "pt": "Faturamento eletrônico na Argentina (ARCA) para freelancers e agências."
+    }
+  },
+  {
+    "id": "automatika",
+    "name": "Automatika",
+    "url": "https://automatika.studio",
+    "logo": "/partners/automatika.svg",
+    "wordmark": false,
+    "description": {
+      "es": "Automatización de procesos, integraciones entre sistemas y reportes automáticos.",
+      "en": "Process automation, system integrations and automated reporting.",
+      "pt": "Automação de processos, integrações entre sistemas e relatórios automáticos."
+    }
+  }
+]

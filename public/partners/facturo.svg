@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512">
+  <!-- White background -->
+  <rect width="64" height="64" rx="8" fill="#ffffff"/>
+
+  <!-- Receipt/invoice with wavy edges + dollar sign, blue #0056b3 -->
+  <g fill="#0056b3" stroke="#0056b3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Receipt outline with zigzag top and bottom -->
+    <path d="
+      M 14 12
+      L 18 16 L 22 12 L 26 16 L 30 12 L 34 16 L 38 12 L 42 16 L 46 12 L 50 16
+      L 50 48
+      L 46 52 L 42 48 L 38 52 L 34 48 L 30 52 L 26 48 L 22 52 L 18 48 L 14 52
+      Z"
+      fill="none"
+      stroke-width="2.5"
+    />
+
+    <!-- Dollar sign $ -->
+    <!-- Vertical line -->
+    <line x1="32" y1="20" x2="32" y2="44" stroke-width="2.5" />
+
+    <!-- Top curve of S -->
+    <path d="M 38 25 C 38 21, 32 20, 28 22 C 24 24, 25 28, 32 30" fill="none" stroke-width="2.5"/>
+
+    <!-- Bottom curve of S -->
+    <path d="M 32 30 C 39 32, 40 36, 36 39 C 33 41, 27 41, 26 38" fill="none" stroke-width="2.5"/>
+  </g>
+</svg>
