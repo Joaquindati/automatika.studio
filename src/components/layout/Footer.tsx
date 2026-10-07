@@ -79,13 +79,21 @@ export default function Footer() {
               {company.map((label, i) => (
                 <li key={label}>
                   <a
-                    href={companyHrefs[i]}
+                    href={companyHrefs[i].startsWith("#") ? `/${locale}${companyHrefs[i]}` : companyHrefs[i]}
                     className="text-sm text-neutral-400 hover:text-primary transition-colors"
                   >
                     {label}
                   </a>
                 </li>
               ))}
+              {/* El blog solo existe en español */}
+              {locale === "es" && (
+                <li>
+                  <a href="/es/blog" className="text-sm text-neutral-400 hover:text-primary transition-colors">
+                    Blog
+                  </a>
+                </li>
+              )}
             </ul>
           </div>
 

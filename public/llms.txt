@@ -1,0 +1,42 @@
+# Automatika
+
+> Automatika (automatika.studio) es un estudio de automatización de procesos con base en Rosario, Argentina. Releva cómo trabaja una empresa, automatiza los procesos repetitivos integrando las herramientas que ya usa (CRM, ERP, email, planillas, facturación, ecommerce) y mide el resultado con dashboards. Trabaja con empresas de Argentina, Uruguay y México, en español, inglés y portugués.
+
+## Servicios
+- Auditoría de procesos: relevamiento de workflows, tareas manuales e integraciones faltantes.
+- Automatización de workflows a medida.
+- Integraciones entre CRM, ERP, email, planillas y otros sistemas, por API o exportaciones programadas.
+- Dashboards y reportes automáticos.
+- Optimización y soporte continuo.
+
+## Cómo trabaja
+1. Estudia el problema con quienes hacen el trabajo.
+2. Integra soluciones a medida sin interrumpir la operación.
+3. Mide y optimiza los resultados con tableros en tiempo real.
+
+## Blog (en español)
+### General
+- [Cuánto cuesta automatizar procesos en una empresa (y cómo saber si conviene)](https://automatika.studio/es/blog/cuanto-cuesta-automatizar-procesos-empresa): El costo de automatizar depende de cuántos sistemas hay que conectar, cuántas excepciones tiene el proceso y si hay que mantenerlo en el tiempo. Para saber si conviene, se compara el costo con las horas manuales que se liberan y los errores que se evitan, empezando por un proceso acotado.
+
+### Argentina
+- [Automatización de procesos para empresas de Buenos Aires: por dónde empezar](https://automatika.studio/es/blog/automatizacion-procesos-empresas-buenos-aires): Para empezar a automatizar en una empresa de Buenos Aires, primero se relevan los procesos con quienes los hacen, se elige uno repetitivo y con pocas excepciones (carga de datos, aprobaciones, reportes) y se automatiza de punta a punta midiendo horas y errores antes y después.
+- [Integrar CRM, ERP y planillas: casos para empresas de Rosario](https://automatika.studio/es/blog/integrar-crm-erp-planillas-rosario): Integrar sistemas es lograr que un dato cargado en un lugar llegue solo a los demás: el cliente del CRM al sistema de gestión, el pedido a facturación, la factura al reporte. Se hace con las APIs de cada herramienta o, si no las tienen, con exportaciones programadas y una base intermedia.
+- [Reportes automáticos y dashboards para pymes de Córdoba](https://automatika.studio/es/blog/reportes-automaticos-dashboards-cordoba): Un reporte automático junta los datos de los sistemas que ya usa la empresa (ventas, facturación, stock, CRM), los ordena en una base y los muestra en un dashboard que se actualiza solo. En una pyme cordobesa, el primer paso es elegir cinco o seis indicadores que alguien mire de verdad cada semana.
+
+### Uruguay
+- [Automatizar pedidos y logística en empresas de Montevideo](https://automatika.studio/es/blog/automatizacion-pedidos-logistica-montevideo): En una distribuidora o comercio de Montevideo, automatizar la logística empieza por centralizar los pedidos que llegan por WhatsApp, mail o web en un solo lugar, generar la hoja de preparación y la ruta en forma automática y avisarle al cliente en cada etapa de la entrega.
+
+### México
+- [Cómo automatizar la operación de una tienda en línea en Guadalajara](https://automatika.studio/es/blog/automatizar-operacion-tienda-en-linea-guadalajara): Cuando una tienda en línea de Guadalajara crece, el cuello de botella deja de ser vender y pasa a ser operar: inventario en varios canales, pedidos que se capturan a mano, facturas que se piden por correo y guías que se generan una por una. Automatizar conecta la tienda con el inventario, el ERP, la facturación y la paquetería.
+- [Reportes de producción automáticos para plantas de Monterrey](https://automatika.studio/es/blog/reportes-produccion-automaticos-monterrey): En una planta industrial de Monterrey, el reporte de producción automático junta lo que hoy se anota en papel o Excel por turno (piezas, scrap, paros, causas) con los datos del ERP y los muestra en un tablero por línea y por turno, con alertas cuando un indicador se sale de rango.
+- [Automatización de procesos en CDMX: de Excel y correo a flujos conectados](https://automatika.studio/es/blog/automatizacion-procesos-cdmx-de-excel-a-flujos): En muchas empresas de la Ciudad de México los procesos viven en archivos de Excel que viajan por correo. Automatizar es convertir esos archivos en flujos: el dato se captura una vez en un formulario o sistema, las aprobaciones llegan solas a quien corresponde y los reportes se generan sin intervención.
+
+## Páginas
+- [Inicio (español)](https://automatika.studio/es) · [English](https://automatika.studio/en) · [Português](https://automatika.studio/pt)
+- [Panel de demostración](https://automatika.studio/es/panel)
+- [Blog](https://automatika.studio/es/blog)
+- [Contacto](https://automatika.studio/es/contacto)
+
+## Contacto
+- WhatsApp: +54 341 644-6621 (https://wa.me/543416446621)
+- Base: Rosario, Santa Fe, Argentina
