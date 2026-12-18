@@ -1,18 +1,25 @@
 # Automatika
 
-> Automatika (automatika.studio) es un estudio de automatización de procesos con base en Rosario, Argentina. Releva cómo trabaja una empresa, automatiza los procesos repetitivos integrando las herramientas que ya usa (CRM, ERP, email, planillas, facturación, ecommerce) y mide el resultado con dashboards. Trabaja con empresas de Argentina, Uruguay y México, en español, inglés y portugués.
+> Automatika (automatika.studio) es un estudio de automatización de procesos con acompañamiento, con base en Rosario, Argentina. Una persona referente releva cómo trabaja la empresa, automatiza junto al equipo los procesos repetitivos integrando las herramientas que ya usa (CRM, ERP, email, planillas, facturación, ecommerce, WhatsApp) y se queda: mide el resultado y ajusta cada mes. Trabaja con empresas de Argentina, Uruguay y México, en español, inglés y portugués.
 
 ## Servicios
 - Auditoría de procesos: relevamiento de workflows, tareas manuales e integraciones faltantes.
-- Automatización de workflows a medida.
+- Automatización de tareas repetitivas: atención y ventas por WhatsApp, pedidos y stock, facturación y cobranzas, tareas administrativas.
 - Integraciones entre CRM, ERP, email, planillas y otros sistemas, por API o exportaciones programadas.
 - Dashboards y reportes automáticos.
-- Optimización y soporte continuo.
+- Acompañamiento continuo: reuniones de seguimiento, monitoreo y mejoras mensuales.
 
 ## Cómo trabaja
-1. Estudia el problema con quienes hacen el trabajo.
-2. Integra soluciones a medida sin interrumpir la operación.
-3. Mide y optimiza los resultados con tableros en tiempo real.
+1. Nos conocemos: una charla de 30 minutos, sin costo.
+2. Diagnóstico: releva los procesos con quienes hacen el trabajo y arma un plan por prioridad.
+3. Lo arma junto al equipo, con sus herramientas de siempre, y lo capacita (2 a 6 semanas).
+4. Acompañamiento mensual: mide resultados, ajusta y suma mejoras.
+
+## Planes
+- Starter: US$200 por mes (hasta 2 automatizaciones, persona referente, reunión mensual).
+- Pro: US$600 por mes (hasta 6 automatizaciones o integraciones, reunión cada 15 días, soporte prioritario).
+- Empresa: según proyecto.
+- Desde Argentina se cobran en pesos al dólar oficial del día. La primera charla y el diagnóstico inicial son gratis.
 
 ## Blog (en español)
 ### General

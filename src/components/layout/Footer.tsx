@@ -1,69 +1,50 @@
 "use client";
 
-import { Linkedin, Twitter, Instagram } from "lucide-react";
+import Link from "next/link";
+import { MessageCircle } from "lucide-react";
 import { useTranslations, useLocale } from "next-intl";
-import { SITE_NAME } from "@/lib/constants";
+import { waLink } from "@/lib/whatsapp";
 
-const companyHrefs = ["#about", "#process-study", "#pricing", "#faq", "https://wa.me/543416446621"];
-
+const companyHrefs = ["#como-trabajamos", "#planes", "#preguntas", "#contacto"];
 const legalHrefs = ["/legal/privacy", "/legal/terms", "/legal/cookies"];
 
+/** El mismo footer en todas las páginas públicas. */
 export default function Footer() {
   const t = useTranslations("footer");
+  const tServicios = useTranslations("servicios");
   const locale = useLocale();
 
-  const services = t.raw("services") as string[];
+  const services = (tServicios.raw("items") as { title: string }[]).map((s) => s.title);
   const company = t.raw("company") as string[];
   const legal = t.raw("legal") as string[];
+  const link = "text-sm text-neutral-400 transition-colors hover:text-primary";
 
   return (
     <footer className="bg-neutral-900 text-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+      <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4">
           <div>
-            <a href="#" className="text-xl font-bold font-heading">
-              {SITE_NAME}
-              <span className="text-primary">.</span>
+            <a href={`/${locale}`} className="font-heading text-xl font-bold">
+              Automatika<span className="text-primary">.</span>
             </a>
-            <p className="mt-4 text-sm text-neutral-400 leading-relaxed">
-              {t("tagline")}
-            </p>
-            <div className="flex gap-4 mt-6">
-              <a
-                href="#"
-                className="w-9 h-9 rounded-full bg-neutral-800 flex items-center justify-center hover:bg-primary transition-colors"
-                aria-label="LinkedIn"
-              >
-                <Linkedin className="w-4 h-4" />
-              </a>
-              <a
-                href="#"
-                className="w-9 h-9 rounded-full bg-neutral-800 flex items-center justify-center hover:bg-primary transition-colors"
-                aria-label="Twitter"
-              >
-                <Twitter className="w-4 h-4" />
-              </a>
-              <a
-                href="#"
-                className="w-9 h-9 rounded-full bg-neutral-800 flex items-center justify-center hover:bg-primary transition-colors"
-                aria-label="Instagram"
-              >
-                <Instagram className="w-4 h-4" />
-              </a>
-            </div>
+            <p className="mt-4 text-sm leading-relaxed text-neutral-400">{t("tagline")}</p>
+            <a
+              href={waLink()}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-6 inline-flex items-center gap-2 rounded-full bg-neutral-800 px-4 py-2 text-sm text-neutral-200 transition-colors hover:bg-primary-700 hover:text-white"
+            >
+              <MessageCircle className="h-4 w-4" aria-hidden="true" />
+              {t("whatsapp")}
+            </a>
           </div>
 
           <div>
-            <h4 className="font-semibold text-sm uppercase tracking-wider mb-4 text-white">
-              {t("servicesTitle")}
-            </h4>
+            <h2 className="mb-4 text-sm font-semibold uppercase tracking-wider text-white">{t("servicesTitle")}</h2>
             <ul className="space-y-3">
               {services.map((service) => (
                 <li key={service}>
-                  <a
-                    href="#services"
-                    className="text-sm text-neutral-400 hover:text-primary transition-colors"
-                  >
+                  <a href={`/${locale}#servicios`} className={link}>
                     {service}
                   </a>
                 </li>
@@ -72,42 +53,32 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="font-semibold text-sm uppercase tracking-wider mb-4 text-white">
-              {t("companyTitle")}
-            </h4>
+            <h2 className="mb-4 text-sm font-semibold uppercase tracking-wider text-white">{t("companyTitle")}</h2>
             <ul className="space-y-3">
               {company.map((label, i) => (
                 <li key={label}>
-                  <a
-                    href={companyHrefs[i].startsWith("#") ? `/${locale}${companyHrefs[i]}` : companyHrefs[i]}
-                    className="text-sm text-neutral-400 hover:text-primary transition-colors"
-                  >
+                  <a href={`/${locale}${companyHrefs[i]}`} className={link}>
                     {label}
                   </a>
                 </li>
               ))}
-              {/* El blog solo existe en español */}
+              {/* El blog sólo existe en español. */}
               {locale === "es" && (
                 <li>
-                  <a href="/es/blog" className="text-sm text-neutral-400 hover:text-primary transition-colors">
+                  <Link href="/es/blog" className={link}>
                     Blog
-                  </a>
+                  </Link>
                 </li>
               )}
             </ul>
           </div>
 
           <div>
-            <h4 className="font-semibold text-sm uppercase tracking-wider mb-4 text-white">
-              {t("legalTitle")}
-            </h4>
+            <h2 className="mb-4 text-sm font-semibold uppercase tracking-wider text-white">{t("legalTitle")}</h2>
             <ul className="space-y-3">
               {legal.map((label, i) => (
                 <li key={label}>
-                  <a
-                    href={`/${locale}${legalHrefs[i]}`}
-                    className="text-sm text-neutral-400 hover:text-primary transition-colors"
-                  >
+                  <a href={`/${locale}${legalHrefs[i]}`} className={link}>
                     {label}
                   </a>
                 </li>
@@ -116,24 +87,11 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-neutral-800 mt-12 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-sm text-neutral-500">
-            &copy; {new Date().getFullYear()} {SITE_NAME}. {t("copyright")}
+        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-neutral-800 pt-8 md:flex-row">
+          <p className="text-sm text-neutral-400">
+            &copy; {new Date().getFullYear()} Automatika. {t("copyright")}
           </p>
-          <div className="flex gap-6">
-            <a
-              href={`/${locale}/legal/privacy`}
-              className="text-sm text-neutral-500 hover:text-primary transition-colors"
-            >
-              {t("privacyPolicy")}
-            </a>
-            <a
-              href={`/${locale}/legal/terms`}
-              className="text-sm text-neutral-500 hover:text-primary transition-colors"
-            >
-              {t("termsConditions")}
-            </a>
-          </div>
+          <p className="text-sm text-neutral-400">{t("madeIn")}</p>
         </div>
       </div>
     </footer>

@@ -45,7 +45,7 @@ export default function PartnersSection() {
                   {!p.wordmark && <span className="text-xl font-bold font-heading text-neutral-900">{p.name}</span>}
                 </div>
                 <p className="text-neutral-500 flex-1 mb-6">{p.description[lang]}</p>
-                <span className="inline-flex items-center gap-1 text-sm font-semibold text-primary-dark">
+                <span className="inline-flex items-center gap-1 text-sm font-semibold text-primary-700">
                   {copy.visit} {new URL(p.url).hostname}
                   <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                 </span>

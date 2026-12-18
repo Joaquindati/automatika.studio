@@ -1,0 +1,44 @@
+{
+  "_nota": "Fotos y videos de Pexels para la home (2026-12-18). Licencia Pexels: uso comercial libre, sin atribución obligatoria. Regla de selección: gente trabajando junta, sin pantallas con contenido visible, sin logos de terceros, nada de apretones de manos ni robots. Para cambiar una foto: cambiar el id y correr `node scripts/pexels-fetch.mjs`. Videos: se muestran 4 s de cada uno, desde el segundo que fija ACOMPANAMIENTO_VIDEOS en src/data/media.ts; el póster webp es ese cuadro, capturado en el navegador.",
+  "photos": [
+    { "name": "hero-referente", "id": 6592560, "aspect": [4, 5], "widths": [600, 1000], "focus": [0.58, 0.5] },
+    { "name": "hero-deposito", "id": 13804490, "aspect": [4, 5], "widths": [600, 1000], "focus": [0.52, 0.5] },
+    { "name": "hero-cafe", "id": 3874031, "aspect": [4, 5], "widths": [600, 1000], "focus": [0.38, 0.5] },
+    { "name": "hero-explica", "id": 7734579, "aspect": [4, 5], "widths": [600, 1000], "focus": [0.66, 0.5] },
+    { "name": "hero-mesa", "id": 5186358, "aspect": [4, 5], "widths": [600, 1000] },
+
+    { "name": "paso-conocernos", "id": 7964140, "aspect": [4, 5], "widths": [500, 900] },
+    { "name": "paso-diagnostico", "id": 4623478, "aspect": [4, 5], "widths": [500, 900], "focus": [0.36, 0.5] },
+    { "name": "paso-juntos", "id": 9301836, "aspect": [4, 5], "widths": [500, 900] },
+    { "name": "paso-seguimiento", "id": 8293641, "aspect": [4, 5], "widths": [500, 900], "focus": [0.66, 0.5] },
+
+    { "name": "serv-whatsapp", "id": 6612691, "aspect": [3, 2], "widths": [480, 800] },
+    { "name": "serv-pedidos", "id": 7857542, "aspect": [3, 2], "widths": [480, 800] },
+    { "name": "serv-facturacion", "id": 8296974, "aspect": [3, 2], "widths": [480, 800] },
+    { "name": "serv-reportes", "id": 7845346, "aspect": [3, 2], "widths": [480, 800] },
+    { "name": "serv-integraciones", "id": 8133809, "aspect": [3, 2], "widths": [480, 800] },
+    { "name": "serv-administracion", "id": 8297044, "aspect": [3, 2], "widths": [480, 800] },
+
+    { "name": "rubro-distribuidoras", "id": 4487486, "aspect": [4, 5], "widths": [360, 720], "focus": [0.55, 0.55] },
+    { "name": "rubro-estudios", "id": 4476378, "aspect": [4, 5], "widths": [360, 720] },
+    { "name": "rubro-tiendas", "id": 7674983, "aspect": [4, 5], "widths": [360, 720], "focus": [0.6, 0.5] },
+    { "name": "rubro-salud", "id": 7108325, "aspect": [4, 5], "widths": [360, 720], "focus": [0.75, 0.6] },
+    { "name": "rubro-logistica", "id": 6169668, "aspect": [4, 5], "widths": [360, 720], "focus": [0.6, 0.5] },
+    { "name": "rubro-inmobiliarias", "id": 7641853, "aspect": [4, 5], "widths": [360, 720], "focus": [0.55, 0.6] },
+    { "name": "rubro-gastronomia", "id": 5920674, "aspect": [4, 5], "widths": [360, 720], "focus": [0.47, 0.5] },
+    { "name": "rubro-talleres", "id": 3846258, "aspect": [4, 5], "widths": [360, 720], "focus": [0.55, 0.5] },
+
+    { "name": "comp-soporte", "id": 8101312, "aspect": [1, 1], "widths": [400, 700], "focus": [0.5, 0.45] },
+    { "name": "comp-pizarra", "id": 39219950, "aspect": [1, 1], "widths": [400, 700], "focus": [0.62, 0.5] },
+    { "name": "comp-festejo", "id": 7682463, "aspect": [1, 1], "widths": [400, 700], "focus": [0.55, 0.5] },
+
+    { "name": "contacto-fondo", "id": 23885856, "aspect": [16, 9], "widths": [900, 1600] }
+  ],
+  "videos": [
+    { "name": "acomp-cafe", "id": 5529078, "url": "https://videos.pexels.com/video-files/5529078/5529078-sd_960_540_30fps.mp4", "nota": "Grupo charlando con café en una oficina. 22,4 s; se usa de 1 s a 5 s." },
+    { "name": "acomp-pizarra", "id": 6062485, "url": "https://videos.pexels.com/video-files/6062485/6062485-sd_960_540_25fps.mp4", "nota": "Manos planificando en una pizarra. 13,9 s; de 1 s a 5 s." },
+    { "name": "acomp-explica", "id": 7651526, "url": "https://videos.pexels.com/video-files/7651526/7651526-sd_960_540_30fps.mp4", "nota": "Él le explica unos papeles a ella. 8,6 s; de 1 s a 5 s." },
+    { "name": "acomp-deposito", "id": 4293548, "url": "https://videos.pexels.com/video-files/4293548/4293548-sd_960_540_25fps.mp4", "nota": "Control de stock con lector en un depósito. 17,4 s; de 1 s a 5 s." },
+    { "name": "acomp-equipo", "id": 8125933, "url": "https://videos.pexels.com/video-files/8125933/8125933-sd_960_540_25fps.mp4", "nota": "Equipo riéndose en la oficina. 29,6 s; de 13 s a 17 s." }
+  ]
+}

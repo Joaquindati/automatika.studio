@@ -33,7 +33,7 @@ export const SERVICE_LD = {
       image: `${SITE_URL}/opengraph-image`,
       telephone: "+543416446621",
       description:
-        "Automatización de procesos a medida: auditoría de workflows, integraciones entre CRM, ERP, email y planillas, y dashboards de resultados para empresas de Argentina, Uruguay y México.",
+        "Automatización de procesos con acompañamiento para pymes: una persona referente, diagnóstico, integraciones entre CRM, ERP, email y planillas, y seguimiento mensual de resultados. Argentina, Uruguay y México.",
       address: { "@type": "PostalAddress", addressLocality: "Rosario", addressRegion: "Santa Fe", addressCountry: "AR" },
       areaServed: [
         { "@type": "Country", name: "Argentina" },
@@ -47,9 +47,9 @@ export const SERVICE_LD = {
         itemListElement: [
           "Auditoría de procesos",
           "Automatización de workflows",
-          "Integraciones a medida (CRM, ERP, email, planillas)",
+          "Integraciones personalizadas (CRM, ERP, email, planillas)",
           "Dashboards y reportes automáticos",
-          "Optimización y soporte continuo",
+          "Acompañamiento y soporte continuo",
         ].map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } })),
       },
     },

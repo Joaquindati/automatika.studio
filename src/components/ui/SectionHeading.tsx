@@ -26,7 +26,7 @@ export default function SectionHeading({
         transition={{ duration: 0.5 }}
         className={`inline-flex flex-col ${alignment === "center" ? "items-center" : "items-start"}`}
       >
-        <p className="text-sm uppercase tracking-widest font-semibold text-primary mb-2">
+        <p className="text-sm uppercase tracking-widest font-semibold text-primary-700 mb-2">
           {eyebrow}
         </p>
         <motion.span

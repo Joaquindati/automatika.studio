@@ -27,10 +27,12 @@ export default function FAQItem({
       transition={{ duration: 0.4, delay: index * 0.08 }}
     >
       <button
+        type="button"
         onClick={onToggle}
-        className="flex items-center justify-between w-full py-5 text-left cursor-pointer group"
+        aria-expanded={isOpen}
+        className="flex items-center justify-between w-full py-5 text-left cursor-pointer group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-lg"
       >
-        <span className="font-semibold text-neutral-900 pr-4 group-hover:text-primary transition-colors">
+        <span className="font-semibold text-neutral-900 pr-4 group-hover:text-primary-700 transition-colors">
           {question}
         </span>
         <motion.span

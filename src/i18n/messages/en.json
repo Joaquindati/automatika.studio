@@ -1,149 +1,375 @@
 {
   "nav": {
-    "process": "Process",
-    "about": "About Us",
-    "pricing": "Pricing",
+    "how": "How we work",
+    "services": "What we automate",
+    "pricing": "Plans",
     "faq": "FAQ",
-    "testimonials": "Testimonials",
-    "getStarted": "Get Started"
+    "contact": "Contact",
+    "demo": "See demo",
+    "cta": "Let's talk",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "home": "Home"
   },
   "hero": {
-    "eyebrow": "Custom Automation",
-    "headingWords": "We Automate Your Company's Processes",
-    "highlight": "End to End",
-    "description": "We study your operation, integrate custom solutions and analyze the results. Automation that truly works for your business.",
-    "cta": "Book a Consultation",
-    "ctaSecondary": "See Our Process",
-    "trust": "Trusted by",
-    "trustSuffix": "businesses automated"
-  },
-  "steps": {
-    "step1": {
-      "eyebrow": "Step 01",
-      "title": "We Study Your Problem in Depth",
-      "description": "Before writing a single line of code, we dive into your operation. We analyze your current workflows, identify bottlenecks, and map every manual process that consumes your team's time and resources.",
-      "bullets": [
-        "Complete audit of existing workflows",
-        "Identification of repetitive and manual tasks",
-        "Mapping of current integrations and gaps",
-        "Detailed report with automation opportunities"
-      ]
+    "eyebrow": "Automation with hands-on support",
+    "title": "We automate your business",
+    "highlight": "with you, step by step.",
+    "description": "We sit down with your team, learn how you work and build together the automations that take hours off their plate. Then we stay: we measure, fine-tune and explain everything in plain words.",
+    "cta": "Book a 30-minute call",
+    "ctaSecondary": "How we support you",
+    "trust": [
+      "One point person for your business",
+      "We answer on WhatsApp",
+      "First call is free"
+    ],
+    "cardTitle": "Your Automatika point person",
+    "cardText": "Knows your business and answers on WhatsApp",
+    "stickers": {
+      "referente": "With you at every step",
+      "deposito": "We get to know your operation in person",
+      "cafe": "First, a conversation",
+      "explica": "Everything explained without jargon",
+      "mesa": "We build it with your team"
     },
-    "step2": {
-      "eyebrow": "Step 02",
-      "title": "We Integrate Custom Solutions",
-      "description": "We design and implement custom automations that connect your existing tools. We don't use generic templates — each solution is built specifically to solve your identified problems.",
-      "bullets": [
-        "Custom automations adapted to your stack",
-        "Integration with CRM, ERP, email and more",
-        "Exhaustive testing before production",
-        "Implementation without disrupting your operation"
-      ]
-    },
-    "step3": {
-      "eyebrow": "Step 03",
-      "title": "We Analyze and Optimize Your Results",
-      "description": "We don't leave after implementation. We measure the real impact of each automation with real-time dashboards, identify new improvement opportunities, and continuously optimize to maximize your ROI.",
-      "bullets": [
-        "Real-time performance dashboards",
-        "Monthly ROI and efficiency reports",
-        "Continuous data-driven optimization",
-        "Dedicated support and proactive scaling"
-      ]
-    }
+    "whatsappMessage": "Hi, I'd like to book a call with Automatika."
   },
-  "whyUs": {
-    "eyebrow": "Why Choose Us",
-    "heading": "We Build Solutions That Work While You Sleep",
-    "p1": "Our team combines deep technical expertise with a business-first mindset. We don't just build automations — we engineer systems that deliver measurable ROI and scale with your growth.",
-    "p2": "Every solution is tailored to your specific workflows, ensuring seamless integration with your existing tools and processes.",
-    "stat1Label": "automation uptime",
-    "stat2Prefix": "Average",
-    "stat2Label": "time savings for clients",
-    "stat3Label": "Dedicated support & maintenance",
-    "svgRevenue": "Revenue",
-    "svgEfficiency": "Efficiency",
-    "feature1Title": "Fast Implementation",
-    "feature1Desc": "Go live in weeks, not months. Our proven frameworks accelerate deployment.",
-    "feature2Title": "Enterprise Reliability",
-    "feature2Desc": "Built with redundancy and monitoring. Your automations never miss a beat.",
-    "feature3Title": "Measurable Results",
-    "feature3Desc": "Every solution comes with analytics so you can track ROI from day one."
+  "videoBand": {
+    "eyebrow": "How we work",
+    "title": "Fewer spreadsheets. More time for your business.",
+    "text": "Automating isn't filling your company with robots: it's letting the tasks that repeat every day run on their own, so your team can focus on what really matters.",
+    "captions": [
+      "First, we get to know you.",
+      "We map how you work.",
+      "We explain every step.",
+      "Repetitive work runs itself.",
+      "And your team gets time back."
+    ],
+    "cta": "See how we support you"
+  },
+  "recorrido": {
+    "eyebrow": "How we support you",
+    "heading": "We don't leave you alone with the technology",
+    "subheading": "Four stages, with the same person from start to finish.",
+    "getsLabel": "You get",
+    "steps": [
+      {
+        "tag": "Week 1",
+        "title": "We get to know you",
+        "text": "A 30-minute call, by video or at your office. You tell us how your team works, what eats up their time and what you'd like to fix first.",
+        "gets": "a first idea of what's worth automating."
+      },
+      {
+        "tag": "Weeks 1–2",
+        "title": "Assessment",
+        "text": "We walk through your processes with the people who run them every day. We map how work flows today and where time gets lost.",
+        "gets": "a map of your processes and a prioritized plan."
+      },
+      {
+        "tag": "Weeks 2–6",
+        "title": "We build it together",
+        "text": "We build the automations on the tools you already use and test them with your team before switching them on. We train everyone who'll use them.",
+        "gets": "automations up and running and a trained team."
+      },
+      {
+        "tag": "Every month",
+        "title": "We keep supporting you",
+        "text": "Every month we review the results together: how much time was saved, what needs adjusting and what's worth adding. If something breaks, we fix it and let you know.",
+        "gets": "a results meeting and continuous improvements."
+      }
+    ]
+  },
+  "porDentro": {
+    "eyebrow": "A look inside",
+    "heading": "What happens while you run your business",
+    "subheading": "Four moments of the work, told in animation.",
+    "tabs": [
+      {
+        "label": "We study",
+        "text": "We spot manual tasks, bottlenecks and repeated steps."
+      },
+      {
+        "label": "We connect",
+        "text": "We link your tools so data moves on its own, no copy and paste."
+      },
+      {
+        "label": "We measure",
+        "text": "A dashboard shows how much time you save and how each automation performs."
+      },
+      {
+        "label": "Your panel",
+        "text": "See the status of every automation and which stage the project is in."
+      }
+    ],
+    "note": "Illustrative animations with sample data.",
+    "demoCta": "See the panel demo"
+  },
+  "servicios": {
+    "eyebrow": "What we automate",
+    "heading": "The tasks that eat up your hours today",
+    "subheading": "If it happens every week and follows clear rules, it can most likely be automated.",
+    "items": [
+      {
+        "title": "WhatsApp support and sales",
+        "text": "Instant answers, bookings and orders taken automatically, with someone from your team when needed."
+      },
+      {
+        "title": "Orders and stock",
+        "text": "Orders are entered once and update stock, warehouse and invoicing without copy and paste."
+      },
+      {
+        "title": "Invoicing and collections",
+        "text": "Invoices issued on time, payment reminders and bank reconciliation."
+      },
+      {
+        "title": "Reports and dashboards",
+        "text": "Your business numbers, updated automatically and explained so you can decide fast."
+      },
+      {
+        "title": "System integrations",
+        "text": "Your management system, CRM, online store and spreadsheets talking to each other."
+      },
+      {
+        "title": "Admin tasks",
+        "text": "Emails, documents, sign-ups and reminders someone does by hand today."
+      }
+    ],
+    "cta": "Have another task in mind? Tell us",
+    "whatsappMessage": "Hi, I'd like to automate a task in my business."
+  },
+  "rubros": {
+    "eyebrow": "Industries we support",
+    "heading": "Every industry has its repetitive tasks",
+    "subheading": "A few examples of what can be automated in each one.",
+    "items": [
+      {
+        "name": "Distributors",
+        "example": "Customer orders go straight to the warehouse and the invoice."
+      },
+      {
+        "name": "Accounting firms",
+        "example": "Each client's paperwork organized and due dates flagged automatically."
+      },
+      {
+        "name": "Online stores",
+        "example": "Sales, shipping and stock in sync across every channel."
+      },
+      {
+        "name": "Healthcare",
+        "example": "Appointments, reminders and confirmations without calling one by one."
+      },
+      {
+        "name": "Logistics",
+        "example": "Shipment tracking and automatic updates to every customer."
+      },
+      {
+        "name": "Real estate",
+        "example": "Inquiries answered instantly and viewings booked on their own."
+      },
+      {
+        "name": "Food service",
+        "example": "Orders, suppliers and costs in one place."
+      },
+      {
+        "name": "Workshops and factories",
+        "example": "Work orders and production without lost paperwork."
+      }
+    ]
+  },
+  "compromisos": {
+    "eyebrow": "Our promise",
+    "heading": "A team that stays",
+    "subheading": "We don't sell you a tool and disappear. This is what you can always expect from us.",
+    "items": [
+      {
+        "title": "One point person",
+        "text": "You always talk to the same person, who knows your business and your team."
+      },
+      {
+        "title": "No jargon",
+        "text": "We tell you what we did and why, in simple words. No black boxes."
+      },
+      {
+        "title": "Measurable results",
+        "text": "We review together how much time was saved and what to do next."
+      },
+      {
+        "title": "We tell you if something fails",
+        "text": "We monitor every automation: if something breaks, we fix it and tell you what happened."
+      }
+    ],
+    "quote": "Your team doesn't have to become technical. That's what we're here for."
   },
   "pricing": {
-    "eyebrow": "Pricing",
-    "heading": "Transparent Plans for Every Business",
-    "subheading": "Start with a free consultation. No hidden fees.",
-    "monthly": "Monthly",
-    "yearly": "Yearly",
-    "save": "Save 20%",
-    "starter": "Starter",
-    "starterTagline": "For small teams getting started",
-    "professional": "Professional",
-    "professionalTagline": "For growing businesses",
-    "enterprise": "Enterprise",
-    "enterpriseTagline": "For organizations at scale",
-    "mostPopular": "Most Popular",
-    "getStarted": "Get Started",
-    "contactUs": "Contact Us",
-    "starterFeatures": ["Up to 3 automated workflows", "1 custom dashboard", "Email support", "Monthly reporting", "Basic integrations"],
-    "professionalFeatures": ["Up to 10 workflows", "5 custom dashboards", "Priority support", "Weekly reporting", "Custom integrations", "API access"],
-    "enterpriseFeatures": ["Unlimited workflows", "Unlimited dashboards", "24/7 dedicated support", "Real-time reporting", "Custom BI solutions", "Dedicated account manager"]
-  },
-  "testimonials": {
-    "eyebrow": "Testimonials",
-    "heading": "See What Others Are Saying",
-    "subheading": "Don't just take our word for it — hear from businesses we've helped transform"
+    "eyebrow": "Plans",
+    "heading": "A monthly plan, no fine print",
+    "subheading": "Choose how much support you need. Plans are month to month and you can switch whenever you want.",
+    "free": "The first call and the initial assessment are free.",
+    "month": "/mo",
+    "recommended": "Recommended",
+    "arsNote": "Prices in Argentine pesos at today's official dollar rate (US$1 = {rate}). Outside Argentina, they're charged in US dollars.",
+    "usdNote": "Prices in US dollars. From Argentina, they're shown and charged in pesos at the day's official rate.",
+    "starter": {
+      "name": "Starter",
+      "tagline": "To start getting organized",
+      "cta": "Start with Starter",
+      "features": [
+        "Up to 2 automations running",
+        "One point person for your business",
+        "Monthly follow-up meeting",
+        "WhatsApp support during business hours",
+        "Monitoring and maintenance included"
+      ]
+    },
+    "pro": {
+      "name": "Pro",
+      "tagline": "Your automation team",
+      "cta": "I want the Pro plan",
+      "features": [
+        "Up to 6 automations or integrations",
+        "Follow-up meeting every two weeks",
+        "Real-time results dashboard",
+        "Improvements and tweaks every month",
+        "Training for your whole team",
+        "Priority support"
+      ]
+    },
+    "enterprise": {
+      "name": "Enterprise",
+      "tagline": "For larger operations",
+      "price": "Custom quote",
+      "cta": "Request a proposal",
+      "features": [
+        "Custom software for your operation",
+        "Integration with your ERP, CRM and online store",
+        "AI chatbots and assistants",
+        "Implementation with a dedicated team",
+        "Service level agreement"
+      ]
+    },
+    "whatsappMessage": "Hi, I'm interested in Automatika's {plan} plan."
   },
   "faq": {
     "eyebrow": "FAQ",
-    "heading": "Frequently Asked Questions",
-    "description": "Have questions? We have answers. If you don't see what you're looking for, reach out to our team.",
-    "contactCta": "Contact our team",
-    "q1": "What types of processes can you automate?",
-    "a1": "We automate a wide range of business processes including data entry, email workflows, CRM updates, invoice processing, employee onboarding, report generation, and cross-platform integrations. If it's repetitive and rule-based, we can likely automate it.",
-    "q2": "How long does a typical implementation take?",
-    "a2": "Most projects go from discovery to launch in 2-6 weeks depending on complexity. Simple automations can be live within days, while comprehensive BI solutions may take 4-8 weeks.",
-    "q3": "Do you integrate with our existing tools?",
-    "a3": "Yes. We work with all major platforms including Salesforce, HubSpot, Slack, Google Workspace, Microsoft 365, Zapier, Make, custom APIs, and hundreds more.",
-    "q4": "What happens after launch?",
-    "a4": "Every plan includes ongoing monitoring and support. We proactively identify issues, optimize performance, and scale your solutions as your business grows.",
-    "q5": "Can I see a demo before committing?",
-    "a5": "Absolutely. We offer a free consultation and demo. We'll assess your needs and show you exactly what we can build, with no obligation."
+    "heading": "What people usually ask us",
+    "description": "Can't find your question? Write to us: a person answers, not a bot.",
+    "contactCta": "Message us on WhatsApp",
+    "items": [
+      {
+        "q": "What does day-to-day support look like?",
+        "a": "You get an Automatika point person who knows your business. You message them on WhatsApp, schedule follow-up meetings (monthly on Starter, every two weeks on Pro) and they keep you posted on every change."
+      },
+      {
+        "q": "Do I need to know about technology?",
+        "a": "No. We handle the technical side and train your team with examples from their own work. If you know how your business runs, that's enough."
+      },
+      {
+        "q": "How long until it's up and running?",
+        "a": "The first automations are usually running 2 to 6 weeks after the assessment, depending on how many tools need connecting."
+      },
+      {
+        "q": "What if something fails?",
+        "a": "We monitor every automation. If something breaks, we fix it and tell you what happened. The Pro plan includes priority support."
+      },
+      {
+        "q": "Do I have to change the tools I use?",
+        "a": "Hardly ever. We work with what you already use: spreadsheets, your management system, your CRM, email and WhatsApp. If adding something makes sense, we explain it first."
+      },
+      {
+        "q": "Can I cancel anytime?",
+        "a": "Yes. Plans are month to month with no minimum term, and you can switch plans whenever you need."
+      },
+      {
+        "q": "Which currency do you charge in?",
+        "a": "In Argentina you see and pay plans in pesos at the day's official dollar rate. From other countries, plans are charged in US dollars."
+      },
+      {
+        "q": "What does the first call include?",
+        "a": "30 minutes to get to know each other and understand your operation. It's free and with no commitment: if we can't help you, we'll tell you."
+      }
+    ]
   },
-  "cta": {
-    "heading": "Ready to Automate Your Business?",
-    "description": "Book a free consultation and see how we can save you 40+ hours a month.",
-    "button": "Get Your Free Consultation",
-    "disclaimer": "No commitment required. We'll build a custom proposal for you."
+  "contacto": {
+    "eyebrow": "Let's talk",
+    "heading": "Tell us what you'd like to automate",
+    "text": "A person from our team will answer, not a bot. The first call is free and with no commitment.",
+    "points": [
+      "A 30-minute call to get to know each other",
+      "We'll tell you honestly if we can help",
+      "Free, no commitment"
+    ],
+    "name": "Your name",
+    "company": "Company (optional)",
+    "message": "What would you like to automate?",
+    "messagePlaceholder": "E.g.: orders come in on WhatsApp and we type them into a spreadsheet by hand.",
+    "submit": "Send on WhatsApp",
+    "hint": "WhatsApp opens with your message ready to send.",
+    "direct": "or message us directly at +54 341 644 6621",
+    "template": "Hi, I'm {name}{company}. I'd like to automate: {message}",
+    "companyJoin": " from {company}",
+    "pageTitle": "Contact | Automatika",
+    "pageDescription": "Tell us which process you want to automate and a person from our team will answer. The first call is free."
   },
   "footer": {
-    "tagline": "Automation and reporting solutions for modern businesses. We help you work smarter, not harder.",
-    "servicesTitle": "Services",
-    "companyTitle": "Company",
+    "tagline": "Automation with hands-on support for small and mid-sized businesses in Argentina and Latin America. We sit down with your team, and we stay.",
+    "servicesTitle": "What we automate",
+    "companyTitle": "Automatika",
     "legalTitle": "Legal",
+    "company": [
+      "How we work",
+      "Plans",
+      "FAQ",
+      "Contact"
+    ],
+    "legal": [
+      "Privacy policy",
+      "Terms of service",
+      "Cookie policy"
+    ],
     "copyright": "All rights reserved.",
-    "services": ["Process Audit", "Workflow Automation", "Custom Integrations", "Dashboards & Reports", "Continuous Optimization", "Dedicated Support"],
-    "company": ["About Us", "Process", "Pricing", "FAQ", "Contact"],
-    "legal": ["Privacy Policy", "Terms of Service", "Cookie Policy"],
-    "privacyPolicy": "Privacy Policy",
-    "termsConditions": "Terms & Conditions"
+    "madeIn": "From Rosario, Argentina.",
+    "whatsapp": "WhatsApp +54 341 644 6621"
   },
   "animations": {
     "study": {
-      "nodes": ["Intake", "Process", "Review", "Output"],
+      "nodes": [
+        "Intake",
+        "Process",
+        "Review",
+        "Output"
+      ],
       "issuesTitle": "Issues Found",
-      "issues": ["Manual data entry", "Bottleneck detected", "Missing integration", "Redundant steps"],
+      "issues": [
+        "Manual data entry",
+        "Bottleneck detected",
+        "Missing integration",
+        "Redundant steps"
+      ],
       "badge": "Audit Complete"
     },
     "integrate": {
-      "platforms": ["CRM", "Email", "Database", "API", "Calendar", "Slack", "ERP", "Sheets"],
+      "platforms": [
+        "CRM",
+        "Email",
+        "Database",
+        "API",
+        "Calendar",
+        "Slack",
+        "ERP",
+        "Sheets"
+      ],
       "hubLabel": "AUTOMATIKA",
       "badge": "All Connected ✓"
     },
     "analyze": {
       "dashboardTitle": "Performance Dashboard",
-      "kpis": ["Efficiency", "Manual Time", "ROI", "Uptime"],
+      "kpis": [
+        "Efficiency",
+        "Manual Time",
+        "ROI",
+        "Uptime"
+      ],
       "badge": "Optimized ✓"
     }
   },
@@ -153,11 +379,26 @@
     "heroTitle": "Everything About Your Automation in One Place",
     "heroDescription": "A centralized dashboard where you can monitor your automations, track project progress, and analyze results in real time.",
     "scenes": [
-      { "title": "Your Centralized Panel", "subtitle": "View the status of all your automations in one place" },
-      { "title": "Real-time Monitoring", "subtitle": "Each automation shows its status, last run, and performance" },
-      { "title": "Project Tracking", "subtitle": "Know exactly what phase your implementation is in and what's next" },
-      { "title": "Detailed Analytics", "subtitle": "Performance metrics, time savings, and ROI in real time" },
-      { "title": "Automatic Reports", "subtitle": "Receive periodic reports by email or download them when you need" }
+      {
+        "title": "Your Centralized Panel",
+        "subtitle": "View the status of all your automations in one place"
+      },
+      {
+        "title": "Real-time Monitoring",
+        "subtitle": "Each automation shows its status, last run, and performance"
+      },
+      {
+        "title": "Project Tracking",
+        "subtitle": "Know exactly what phase your implementation is in and what's next"
+      },
+      {
+        "title": "Detailed Analytics",
+        "subtitle": "Performance metrics, time savings, and ROI in real time"
+      },
+      {
+        "title": "Automatic Reports",
+        "subtitle": "Receive periodic reports by email or download them when you need"
+      }
     ],
     "feature1Title": "Live Monitoring",
     "feature1Desc": "See each automation's status, execution history, and error alerts in real time.",
@@ -238,12 +479,12 @@
     "skipLocation": "Skip"
   },
   "metadata": {
-    "title": "Automatika | Custom Automation Services",
-    "description": "We study your operation, integrate custom solutions and analyze the results. Automation that truly works for your business."
+    "title": "Automatika | Automation with hands-on support for SMBs",
+    "description": "We automate your business processes with you: assessment, implementation and monthly follow-up with one point person. Plans from US$200 a month."
   },
   "cookieConsent": {
     "message": "We use essential cookies to ensure our website works properly.",
-    "learnMore": "Learn more",
+    "learnMore": "Read the cookie policy",
     "accept": "Accept",
     "reject": "Reject"
   },

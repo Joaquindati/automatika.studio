@@ -7,17 +7,22 @@ interface ButtonProps {
   href?: string;
   onClick?: () => void;
   className?: string;
+  /** Abre en otra pestaña (WhatsApp). */
+  external?: boolean;
+  type?: "button" | "submit";
+  disabled?: boolean;
 }
 
 const variantStyles = {
+  // Verde 700 para el fondo: con texto blanco pasa AA (el #22c55e da 2,3:1, ver BRAND-MANUAL y brand-brief).
   primary:
-    "bg-primary text-white hover:bg-primary-dark shadow-lg shadow-primary/25 hover:shadow-primary/40",
+    "bg-primary-700 text-white hover:bg-primary-800 shadow-lg shadow-primary/25 hover:shadow-primary/40",
   secondary:
-    "bg-transparent text-primary border-2 border-primary hover:bg-primary hover:text-white",
+    "bg-transparent text-primary-700 border-2 border-primary-700 hover:bg-primary-700 hover:text-white",
   outline:
-    "bg-transparent text-neutral-900 border-2 border-neutral-200 hover:border-primary hover:text-primary",
+    "bg-white/70 text-neutral-900 border-2 border-neutral-200 hover:border-primary hover:text-primary-700",
   white:
-    "bg-white text-primary hover:bg-neutral-50 shadow-lg",
+    "bg-white text-primary-700 hover:bg-neutral-50 shadow-lg",
 };
 
 const sizeStyles = {
@@ -33,21 +38,24 @@ export default function Button({
   href,
   onClick,
   className = "",
+  external = false,
+  type = "button",
+  disabled = false,
 }: ButtonProps) {
   const baseStyles =
-    "inline-flex items-center justify-center font-medium rounded-full transition-all duration-200 cursor-pointer";
+    "inline-flex items-center justify-center font-medium rounded-full transition-all duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-60";
   const styles = `${baseStyles} ${variantStyles[variant]} ${sizeStyles[size]} ${className}`;
 
   if (href) {
     return (
-      <a href={href} className={styles}>
+      <a href={href} className={styles} {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}>
         {children}
       </a>
     );
   }
 
   return (
-    <button onClick={onClick} className={styles}>
+    <button type={type} onClick={onClick} disabled={disabled} className={styles}>
       {children}
     </button>
   );

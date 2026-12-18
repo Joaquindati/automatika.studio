@@ -1,149 +1,375 @@
 {
   "nav": {
-    "process": "Proceso",
-    "about": "Nosotros",
-    "pricing": "Precios",
-    "faq": "FAQ",
-    "testimonials": "Testimonios",
-    "getStarted": "Comenzar"
+    "how": "Cómo trabajamos",
+    "services": "Qué automatizamos",
+    "pricing": "Planes",
+    "faq": "Preguntas",
+    "contact": "Contacto",
+    "demo": "Ver demo",
+    "cta": "Hablemos",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "language": "Idioma",
+    "home": "Inicio"
   },
   "hero": {
-    "eyebrow": "Automatización Personalizada",
-    "headingWords": "Automatizamos los Procesos de tu Empresa",
-    "highlight": "de Principio a Fin",
-    "description": "Estudiamos tu operación, integramos soluciones a medida y analizamos los resultados. Automatización que realmente funciona para tu negocio.",
-    "cta": "Agenda una Consulta",
-    "ctaSecondary": "Ver Nuestro Proceso",
-    "trust": "Confianza de",
-    "trustSuffix": "empresas automatizadas"
-  },
-  "steps": {
-    "step1": {
-      "eyebrow": "Paso 01",
-      "title": "Estudiamos tu Problema a Fondo",
-      "description": "Antes de escribir una sola línea de código, nos sumergimos en tu operación. Analizamos tus workflows actuales, identificamos cuellos de botella y mapeamos cada proceso manual que consume tiempo y recursos de tu equipo.",
-      "bullets": [
-        "Auditoría completa de workflows existentes",
-        "Identificación de tareas repetitivas y manuales",
-        "Mapeo de integraciones actuales y gaps",
-        "Informe detallado con oportunidades de automatización"
-      ]
+    "eyebrow": "Automatización con acompañamiento",
+    "title": "Automatizamos tu empresa",
+    "highlight": "con vos, paso a paso.",
+    "description": "Nos sentamos con tu equipo, entendemos cómo trabajan y armamos juntos las automatizaciones que les sacan horas de encima. Después nos quedamos: medimos, ajustamos y te explicamos todo sin vueltas.",
+    "cta": "Agendá una charla de 30 min",
+    "ctaSecondary": "Cómo te acompañamos",
+    "trust": [
+      "Una persona referente para tu empresa",
+      "Te respondemos por WhatsApp",
+      "Primera charla sin costo"
+    ],
+    "cardTitle": "Tu referente en Automatika",
+    "cardText": "Conoce tu negocio y te responde por WhatsApp",
+    "stickers": {
+      "referente": "Te acompañamos en cada paso",
+      "deposito": "Conocemos tu operación en persona",
+      "cafe": "Primero, una charla",
+      "explica": "Te explicamos todo sin jerga",
+      "mesa": "Lo armamos con tu equipo"
     },
-    "step2": {
-      "eyebrow": "Paso 02",
-      "title": "Integramos Soluciones a Medida",
-      "description": "Diseñamos e implementamos automatizaciones personalizadas que conectan tus herramientas existentes. No usamos plantillas genéricas — cada solución se construye específicamente para resolver tus problemas identificados.",
-      "bullets": [
-        "Automatizaciones custom adaptadas a tu stack",
-        "Integración con CRM, ERP, email y más",
-        "Testing exhaustivo antes de poner en producción",
-        "Implementación sin interrumpir tu operación"
-      ]
-    },
-    "step3": {
-      "eyebrow": "Paso 03",
-      "title": "Analizamos y Optimizamos tus Resultados",
-      "description": "No nos vamos después de implementar. Medimos el impacto real de cada automatización con dashboards en tiempo real, identificamos nuevas oportunidades de mejora y optimizamos continuamente para maximizar tu ROI.",
-      "bullets": [
-        "Dashboards de rendimiento en tiempo real",
-        "Reportes mensuales de ROI y eficiencia",
-        "Optimización continua basada en datos",
-        "Soporte dedicado y escalamiento proactivo"
-      ]
-    }
+    "whatsappMessage": "Hola, quiero agendar una charla con Automatika."
   },
-  "whyUs": {
-    "eyebrow": "Por Qué Elegirnos",
-    "heading": "Construimos Soluciones que Trabajan Mientras Dormís",
-    "p1": "Nuestro equipo combina experiencia técnica profunda con una mentalidad orientada al negocio. No solo construimos automatizaciones — diseñamos sistemas que entregan ROI medible y escalan con tu crecimiento.",
-    "p2": "Cada solución está adaptada a tus workflows específicos, asegurando una integración perfecta con tus herramientas y procesos existentes.",
-    "stat1Label": "uptime de automatización",
-    "stat2Prefix": "Promedio",
-    "stat2Label": "ahorro de tiempo para clientes",
-    "stat3Label": "Soporte dedicado y mantenimiento",
-    "svgRevenue": "Ingresos",
-    "svgEfficiency": "Eficiencia",
-    "feature1Title": "Implementación Rápida",
-    "feature1Desc": "En producción en semanas, no meses. Nuestros frameworks aceleran el despliegue.",
-    "feature2Title": "Confiabilidad Enterprise",
-    "feature2Desc": "Construido con redundancia y monitoreo. Tus automatizaciones nunca fallan.",
-    "feature3Title": "Resultados Medibles",
-    "feature3Desc": "Cada solución incluye analíticas para que puedas rastrear el ROI desde el día uno."
+  "videoBand": {
+    "eyebrow": "Así trabajamos",
+    "title": "Menos planillas. Más tiempo para tu negocio.",
+    "text": "Automatizar no es llenar tu empresa de robots: es que las tareas que se repiten todos los días se hagan solas, y que tu equipo se dedique a lo que de verdad importa.",
+    "captions": [
+      "Primero nos conocemos.",
+      "Ordenamos cómo trabajás.",
+      "Te explicamos cada paso.",
+      "Lo repetitivo se hace solo.",
+      "Y tu equipo gana tiempo."
+    ],
+    "cta": "Ver cómo te acompañamos"
+  },
+  "recorrido": {
+    "eyebrow": "Cómo te acompañamos",
+    "heading": "No te dejamos solo con la tecnología",
+    "subheading": "Cuatro etapas, con la misma persona de principio a fin.",
+    "getsLabel": "Te llevás",
+    "steps": [
+      {
+        "tag": "Semana 1",
+        "title": "Nos conocemos",
+        "text": "Una charla de 30 minutos, por videollamada o en tu oficina. Nos contás cómo trabajan, qué les quita tiempo y qué te gustaría resolver primero.",
+        "gets": "una primera idea de qué conviene automatizar."
+      },
+      {
+        "tag": "Semanas 1 y 2",
+        "title": "Diagnóstico",
+        "text": "Recorremos tus procesos con las personas que los hacen todos los días. Dibujamos cómo fluye el trabajo hoy y dónde se pierde tiempo.",
+        "gets": "un mapa de tus procesos y un plan ordenado por prioridad."
+      },
+      {
+        "tag": "Semanas 2 a 6",
+        "title": "Lo armamos juntos",
+        "text": "Construimos las automatizaciones con tus herramientas de siempre y las probamos con tu equipo antes de encenderlas. Capacitamos a cada persona que las va a usar.",
+        "gets": "automatizaciones funcionando y tu equipo capacitado."
+      },
+      {
+        "tag": "Todos los meses",
+        "title": "Te seguimos acompañando",
+        "text": "Cada mes revisamos juntos los resultados: cuánto tiempo se ahorró, qué hay que ajustar y qué conviene sumar. Si algo falla, lo resolvemos y te avisamos.",
+        "gets": "una reunión de resultados y mejoras continuas."
+      }
+    ]
+  },
+  "porDentro": {
+    "eyebrow": "Así se ve por dentro",
+    "heading": "Lo que pasa mientras vos atendés tu negocio",
+    "subheading": "Cuatro momentos del trabajo, contados en animación.",
+    "tabs": [
+      {
+        "label": "Estudiamos",
+        "text": "Detectamos tareas manuales, cuellos de botella y pasos repetidos."
+      },
+      {
+        "label": "Conectamos",
+        "text": "Unimos tus herramientas para que los datos viajen solos, sin copiar y pegar."
+      },
+      {
+        "label": "Medimos",
+        "text": "Un tablero muestra cuánto tiempo se ahorra y cómo rinde cada automatización."
+      },
+      {
+        "label": "Tu panel",
+        "text": "Ves el estado de cada automatización y en qué etapa está el proyecto."
+      }
+    ],
+    "note": "Animaciones ilustrativas, con datos de ejemplo.",
+    "demoCta": "Ver la demo del panel"
+  },
+  "servicios": {
+    "eyebrow": "Qué automatizamos",
+    "heading": "Las tareas que hoy te sacan horas",
+    "subheading": "Si se repite todas las semanas y sigue reglas claras, seguramente se puede automatizar.",
+    "items": [
+      {
+        "title": "Atención y ventas por WhatsApp",
+        "text": "Respuestas al instante, turnos y pedidos tomados solos, y una persona de tu equipo cuando hace falta."
+      },
+      {
+        "title": "Pedidos y stock",
+        "text": "Los pedidos se cargan una sola vez y actualizan stock, depósito y facturación sin copiar y pegar."
+      },
+      {
+        "title": "Facturación y cobranzas",
+        "text": "Facturas emitidas a tiempo, recordatorios de pago y conciliación con el banco."
+      },
+      {
+        "title": "Reportes y tableros",
+        "text": "Los números de tu negocio actualizados solos y explicados para que decidas rápido."
+      },
+      {
+        "title": "Integraciones entre sistemas",
+        "text": "Tu sistema de gestión, tu CRM, tu tienda y tus planillas hablando entre sí."
+      },
+      {
+        "title": "Tareas administrativas",
+        "text": "Mails, documentos, altas y recordatorios que hoy alguien hace a mano."
+      }
+    ],
+    "cta": "¿Tenés otra tarea en mente? Contanos",
+    "whatsappMessage": "Hola, quiero automatizar una tarea de mi empresa."
+  },
+  "rubros": {
+    "eyebrow": "Rubros que acompañamos",
+    "heading": "Cada rubro tiene sus tareas que se repiten",
+    "subheading": "Algunos ejemplos de lo que se puede automatizar en cada uno.",
+    "items": [
+      {
+        "name": "Distribuidoras",
+        "example": "Los pedidos de los clientes llegan directo al depósito y a la factura."
+      },
+      {
+        "name": "Estudios contables",
+        "example": "La documentación de cada cliente ordenada y los vencimientos avisados solos."
+      },
+      {
+        "name": "Tiendas online",
+        "example": "Ventas, envíos y stock sincronizados en todos los canales."
+      },
+      {
+        "name": "Salud",
+        "example": "Turnos, recordatorios y confirmaciones sin llamar uno por uno."
+      },
+      {
+        "name": "Logística",
+        "example": "Seguimiento de envíos y avisos automáticos a cada cliente."
+      },
+      {
+        "name": "Inmobiliarias",
+        "example": "Consultas respondidas al momento y visitas agendadas solas."
+      },
+      {
+        "name": "Gastronomía",
+        "example": "Pedidos, proveedores y costos en un solo lugar."
+      },
+      {
+        "name": "Talleres y fábricas",
+        "example": "Órdenes de trabajo y producción sin papeles perdidos."
+      }
+    ]
+  },
+  "compromisos": {
+    "eyebrow": "Lo que te prometemos",
+    "heading": "Un equipo que se queda",
+    "subheading": "No te vendemos una herramienta para después desaparecer. Esto es lo que podés esperar de nosotros, siempre.",
+    "items": [
+      {
+        "title": "Una persona referente",
+        "text": "Siempre hablás con la misma persona, que conoce tu negocio y a tu equipo."
+      },
+      {
+        "title": "Todo explicado sin jerga",
+        "text": "Te contamos qué hicimos y por qué, con palabras simples. Nada de cajas negras."
+      },
+      {
+        "title": "Resultados que se miden",
+        "text": "Revisamos juntos cuánto tiempo se ahorró y qué conviene hacer después."
+      },
+      {
+        "title": "Te avisamos si algo falla",
+        "text": "Monitoreamos cada automatización: si algo se corta, lo resolvemos y te contamos qué pasó."
+      }
+    ],
+    "quote": "Tu equipo no tiene que volverse técnico. Para eso estamos nosotros."
   },
   "pricing": {
-    "eyebrow": "Precios",
-    "heading": "Planes Transparentes para Cada Empresa",
-    "subheading": "Comenzá con una consulta gratuita. Sin costos ocultos.",
-    "monthly": "Mensual",
-    "yearly": "Anual",
-    "save": "Ahorrá 20%",
-    "starter": "Starter",
-    "starterTagline": "Para equipos pequeños que comienzan",
-    "professional": "Professional",
-    "professionalTagline": "Para empresas en crecimiento",
-    "enterprise": "Enterprise",
-    "enterpriseTagline": "Para organizaciones a escala",
-    "mostPopular": "Más Popular",
-    "getStarted": "Comenzar",
-    "contactUs": "Contactanos",
-    "starterFeatures": ["Hasta 3 workflows automatizados", "1 dashboard personalizado", "Soporte por email", "Reportes mensuales", "Integraciones básicas"],
-    "professionalFeatures": ["Hasta 10 workflows", "5 dashboards personalizados", "Soporte prioritario", "Reportes semanales", "Integraciones custom", "Acceso API"],
-    "enterpriseFeatures": ["Workflows ilimitados", "Dashboards ilimitados", "Soporte dedicado 24/7", "Reportes en tiempo real", "Soluciones BI custom", "Account manager dedicado"]
-  },
-  "testimonials": {
-    "eyebrow": "Testimonios",
-    "heading": "Lo Que Dicen Nuestros Clientes",
-    "subheading": "No solo nos creas a nosotros — escuchá a las empresas que ayudamos a transformar"
+    "eyebrow": "Planes",
+    "heading": "Un abono mensual, sin letra chica",
+    "subheading": "Elegí cuánto acompañamiento necesitás. El abono es mes a mes y podés cambiar de plan cuando quieras.",
+    "free": "La primera charla y el diagnóstico inicial son gratis.",
+    "month": "/mes",
+    "recommended": "Recomendado",
+    "arsNote": "Precios en pesos argentinos al dólar oficial de hoy (US$1 = {rate}). Fuera de Argentina se cobran en dólares.",
+    "usdNote": "Precios en dólares estadounidenses. Desde Argentina se ven y se cobran en pesos, al dólar oficial del día.",
+    "starter": {
+      "name": "Starter",
+      "tagline": "Para empezar a ordenar",
+      "cta": "Empezar con Starter",
+      "features": [
+        "Hasta 2 automatizaciones funcionando",
+        "Una persona referente para tu empresa",
+        "Reunión de seguimiento una vez por mes",
+        "Soporte por WhatsApp en horario laboral",
+        "Monitoreo y mantenimiento incluidos"
+      ]
+    },
+    "pro": {
+      "name": "Pro",
+      "tagline": "Tu equipo de automatización",
+      "cta": "Quiero el plan Pro",
+      "features": [
+        "Hasta 6 automatizaciones o integraciones",
+        "Reunión de seguimiento cada 15 días",
+        "Tablero de resultados en tiempo real",
+        "Mejoras y ajustes todos los meses",
+        "Capacitación para todo tu equipo",
+        "Soporte prioritario"
+      ]
+    },
+    "enterprise": {
+      "name": "Empresa",
+      "tagline": "Para operaciones más grandes",
+      "price": "Según proyecto",
+      "cta": "Pedir propuesta",
+      "features": [
+        "Software personalizado para tu operación",
+        "Integración con tu ERP, CRM y tienda online",
+        "Chatbots y asistentes con IA",
+        "Implementación con equipo dedicado",
+        "Acuerdo de nivel de servicio"
+      ]
+    },
+    "whatsappMessage": "Hola, me interesa el plan {plan} de Automatika."
   },
   "faq": {
-    "eyebrow": "FAQ",
-    "heading": "Preguntas Frecuentes",
-    "description": "¿Tenés preguntas? Tenemos respuestas. Si no encontrás lo que buscás, contactá a nuestro equipo.",
-    "contactCta": "Contactar a nuestro equipo",
-    "q1": "¿Qué tipos de procesos pueden automatizar?",
-    "a1": "Automatizamos una amplia gama de procesos empresariales: entrada de datos, workflows de email, actualizaciones de CRM, procesamiento de facturas, onboarding de empleados, generación de reportes e integraciones entre plataformas. Si es repetitivo y basado en reglas, probablemente podemos automatizarlo.",
-    "q2": "¿Cuánto tiempo toma una implementación típica?",
-    "a2": "La mayoría de los proyectos van del descubrimiento al lanzamiento en 2-6 semanas dependiendo de la complejidad. Automatizaciones simples pueden estar activas en días, mientras que soluciones integrales de BI pueden tomar 4-8 semanas.",
-    "q3": "¿Se integran con nuestras herramientas actuales?",
-    "a3": "Sí. Trabajamos con todas las plataformas principales incluyendo Salesforce, HubSpot, Slack, Google Workspace, Microsoft 365, Zapier, Make, APIs personalizadas y cientos más.",
-    "q4": "¿Qué pasa después de la implementación?",
-    "a4": "Cada plan incluye monitoreo y soporte continuo. Identificamos problemas proactivamente, optimizamos el rendimiento y escalamos tus soluciones a medida que tu negocio crece.",
-    "q5": "¿Puedo ver una demo antes de contratar?",
-    "a5": "Por supuesto. Ofrecemos una consulta y demo gratuita. Evaluaremos tus necesidades y te mostraremos exactamente lo que podemos construir, sin compromiso."
+    "eyebrow": "Preguntas frecuentes",
+    "heading": "Lo que nos suelen preguntar",
+    "description": "¿No encontrás tu duda? Escribinos: te responde una persona, no un bot.",
+    "contactCta": "Escribinos por WhatsApp",
+    "items": [
+      {
+        "q": "¿Cómo es el acompañamiento en el día a día?",
+        "a": "Tenés una persona referente de Automatika que conoce tu negocio. Le escribís por WhatsApp, coordinan reuniones de seguimiento (una por mes en Starter, cada 15 días en Pro) y te mantiene al tanto de cada cambio."
+      },
+      {
+        "q": "¿Necesito saber de tecnología?",
+        "a": "No. Nos ocupamos de la parte técnica y capacitamos a tu equipo con ejemplos de su propio trabajo. Si sabés cómo funciona tu negocio, alcanza."
+      },
+      {
+        "q": "¿Cuánto tarda en estar funcionando?",
+        "a": "Las primeras automatizaciones suelen estar andando entre 2 y 6 semanas después del diagnóstico, según cuántas herramientas haya que conectar."
+      },
+      {
+        "q": "¿Qué pasa si algo falla?",
+        "a": "Monitoreamos cada automatización. Si algo se corta, lo arreglamos y te contamos qué pasó. En el plan Pro tenés soporte prioritario."
+      },
+      {
+        "q": "¿Tengo que cambiar las herramientas que uso?",
+        "a": "Casi nunca. Trabajamos con lo que ya usás: planillas, tu sistema de gestión, tu CRM, el mail y WhatsApp. Si conviene sumar algo, te lo explicamos antes."
+      },
+      {
+        "q": "¿Puedo cancelar cuando quiera?",
+        "a": "Sí. El abono es mes a mes, sin permanencia mínima, y podés cambiar de plan cuando lo necesites."
+      },
+      {
+        "q": "¿Me cobran en pesos?",
+        "a": "Si estás en Argentina, ves y pagás los planes en pesos, al dólar oficial del día. Desde otros países se cobran en dólares."
+      },
+      {
+        "q": "¿Qué incluye la primera charla?",
+        "a": "30 minutos para conocernos y entender tu operación. Es sin costo y sin compromiso: si vemos que no te podemos ayudar, te lo decimos."
+      }
+    ]
   },
-  "cta": {
-    "heading": "¿Listo para Automatizar tu Empresa?",
-    "description": "Agendá una consulta gratuita y descubrí cómo podemos ahorrarte 40+ horas al mes.",
-    "button": "Obtené tu Consulta Gratuita",
-    "disclaimer": "Sin compromiso. Te armaremos una propuesta personalizada."
+  "contacto": {
+    "eyebrow": "Hablemos",
+    "heading": "Contanos qué te gustaría automatizar",
+    "text": "Te responde una persona del equipo, no un bot. La primera charla es sin costo y sin compromiso.",
+    "points": [
+      "Una charla de 30 minutos para conocernos",
+      "Te decimos con honestidad si te podemos ayudar",
+      "Sin costo y sin compromiso"
+    ],
+    "name": "Tu nombre",
+    "company": "Empresa (opcional)",
+    "message": "¿Qué te gustaría automatizar?",
+    "messagePlaceholder": "Ej.: los pedidos nos llegan por WhatsApp y los cargamos a mano en una planilla.",
+    "submit": "Enviar por WhatsApp",
+    "hint": "Se abre WhatsApp con tu mensaje listo para enviar.",
+    "direct": "o escribinos directo al +54 341 644 6621",
+    "template": "Hola, soy {name}{company}. Me gustaría automatizar: {message}",
+    "companyJoin": " de {company}",
+    "pageTitle": "Contacto | Automatika",
+    "pageDescription": "Contanos qué proceso querés automatizar y te responde una persona del equipo. La primera charla es sin costo."
   },
   "footer": {
-    "tagline": "Soluciones de automatización y reportes para empresas modernas. Te ayudamos a trabajar más inteligente, no más duro.",
-    "servicesTitle": "Servicios",
-    "companyTitle": "Empresa",
+    "tagline": "Automatización con acompañamiento para pymes de Argentina y Latinoamérica. Nos sentamos con tu equipo y nos quedamos.",
+    "servicesTitle": "Qué automatizamos",
+    "companyTitle": "Automatika",
     "legalTitle": "Legal",
+    "company": [
+      "Cómo trabajamos",
+      "Planes",
+      "Preguntas",
+      "Contacto"
+    ],
+    "legal": [
+      "Política de privacidad",
+      "Términos del servicio",
+      "Política de cookies"
+    ],
     "copyright": "Todos los derechos reservados.",
-    "services": ["Auditoría de Procesos", "Workflow Automation", "Integraciones Custom", "Dashboards & Reportes", "Optimización Continua", "Soporte Dedicado"],
-    "company": ["Nosotros", "Proceso", "Precios", "FAQ", "Contacto"],
-    "legal": ["Política de Privacidad", "Términos de Servicio", "Política de Cookies"],
-    "privacyPolicy": "Política de Privacidad",
-    "termsConditions": "Términos y Condiciones"
+    "madeIn": "Desde Rosario, Argentina.",
+    "whatsapp": "WhatsApp +54 341 644 6621"
   },
   "animations": {
     "study": {
-      "nodes": ["Entrada", "Proceso", "Revisión", "Salida"],
+      "nodes": [
+        "Entrada",
+        "Proceso",
+        "Revisión",
+        "Salida"
+      ],
       "issuesTitle": "Problemas Encontrados",
-      "issues": ["Entrada manual de datos", "Cuello de botella", "Integración faltante", "Pasos redundantes"],
+      "issues": [
+        "Entrada manual de datos",
+        "Cuello de botella",
+        "Integración faltante",
+        "Pasos redundantes"
+      ],
       "badge": "Auditoría Completa"
     },
     "integrate": {
-      "platforms": ["CRM", "Email", "Base Datos", "API", "Calendario", "Slack", "ERP", "Sheets"],
+      "platforms": [
+        "CRM",
+        "Email",
+        "Base Datos",
+        "API",
+        "Calendario",
+        "Slack",
+        "ERP",
+        "Sheets"
+      ],
       "hubLabel": "AUTOMATIKA",
       "badge": "Todo Conectado ✓"
     },
     "analyze": {
       "dashboardTitle": "Panel de Rendimiento",
-      "kpis": ["Eficiencia", "Tiempo Manual", "ROI", "Uptime"],
+      "kpis": [
+        "Eficiencia",
+        "Tiempo Manual",
+        "ROI",
+        "Uptime"
+      ],
       "badge": "Optimizado ✓"
     }
   },
@@ -153,11 +379,26 @@
     "heroTitle": "Todo Sobre tu Automatización en un Solo Lugar",
     "heroDescription": "Un dashboard centralizado donde podés monitorear tus automatizaciones, seguir el progreso del proyecto y analizar resultados en tiempo real.",
     "scenes": [
-      { "title": "Tu Panel Centralizado", "subtitle": "Visualizá el estado de todas tus automatizaciones en un solo lugar" },
-      { "title": "Monitoreo en Tiempo Real", "subtitle": "Cada automatización muestra su estado, última ejecución y rendimiento" },
-      { "title": "Seguimiento del Proyecto", "subtitle": "Sabé exactamente en qué fase está tu implementación y qué viene después" },
-      { "title": "Analítica Detallada", "subtitle": "Métricas de rendimiento, ahorro de tiempo y ROI en tiempo real" },
-      { "title": "Reportes Automáticos", "subtitle": "Recibí reportes periódicos en tu email o descargalos cuando los necesites" }
+      {
+        "title": "Tu Panel Centralizado",
+        "subtitle": "Visualizá el estado de todas tus automatizaciones en un solo lugar"
+      },
+      {
+        "title": "Monitoreo en Tiempo Real",
+        "subtitle": "Cada automatización muestra su estado, última ejecución y rendimiento"
+      },
+      {
+        "title": "Seguimiento del Proyecto",
+        "subtitle": "Sabé exactamente en qué fase está tu implementación y qué viene después"
+      },
+      {
+        "title": "Analítica Detallada",
+        "subtitle": "Métricas de rendimiento, ahorro de tiempo y ROI en tiempo real"
+      },
+      {
+        "title": "Reportes Automáticos",
+        "subtitle": "Recibí reportes periódicos en tu email o descargalos cuando los necesites"
+      }
     ],
     "feature1Title": "Monitoreo en Vivo",
     "feature1Desc": "Vé el estado de cada automatización, historial de ejecuciones y alertas de error en tiempo real.",
@@ -238,12 +479,12 @@
     "skipLocation": "Omitir"
   },
   "metadata": {
-    "title": "Automatika | Servicios de Automatización Personalizada",
-    "description": "Estudiamos tu operación, integramos soluciones a medida y analizamos los resultados. Automatización que realmente funciona para tu negocio."
+    "title": "Automatika | Automatización con acompañamiento para pymes",
+    "description": "Automatizamos los procesos de tu empresa con vos: diagnóstico, implementación y seguimiento mensual con una persona referente. Planes desde US$200 por mes."
   },
   "cookieConsent": {
     "message": "Utilizamos cookies esenciales para el correcto funcionamiento del sitio.",
-    "learnMore": "Más información",
+    "learnMore": "Ver la política de cookies",
     "accept": "Aceptar",
     "reject": "Rechazar"
   },
