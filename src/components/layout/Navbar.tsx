@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { Menu, X, Globe } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useTranslations, useLocale } from "next-intl";
@@ -44,12 +44,28 @@ export default function Navbar() {
   const pathname = usePathname();
   const onHome = pathname === `/${locale}` || pathname === `/${locale}/`;
   const [isScrolled, setIsScrolled] = useState(false);
+  const [isHidden, setIsHidden] = useState(false);
   const [isMobileOpen, setIsMobileOpen] = useState(false);
   const [isLangOpen, setIsLangOpen] = useState(false);
   const activeId = useScrollSpy(SECTIONS.map((s) => s.id));
+  const headerRef = useRef<HTMLElement>(null);
 
+  // Se oculta al bajar y vuelve al subir; cerca del tope o con un menú abierto queda visible.
   useEffect(() => {
-    const handleScroll = () => setIsScrolled(window.scrollY > 40);
+    let last = window.scrollY;
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 40);
+      // Acotado para ignorar el rebote elástico de iOS en los bordes.
+      const y = Math.min(Math.max(0, window.scrollY), document.documentElement.scrollHeight - window.innerHeight);
+      if (y <= 80) {
+        setIsHidden(false);
+        last = y;
+        return;
+      }
+      if (Math.abs(y - last) < 8) return;
+      setIsHidden(y > last && !headerRef.current?.querySelector('[aria-expanded="true"]'));
+      last = y;
+    };
     handleScroll();
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
@@ -75,9 +91,10 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed left-0 right-0 top-0 z-50 transition-all duration-300 ${
+      ref={headerRef}
+      className={`fixed left-0 right-0 top-0 z-50 transition-all duration-300 motion-reduce:transition-none ${
         solid ? "border-b border-neutral-200/70 bg-white/95 shadow-sm backdrop-blur-sm" : "border-b border-transparent bg-transparent"
-      }`}
+      } ${isHidden ? "-translate-y-full has-[:focus-visible]:translate-y-0" : ""}`}
     >
       <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:h-20 lg:px-8">
         <a href={`/${locale}`} className="font-heading text-xl font-bold text-neutral-900" aria-label={`Automatika · ${t("home")}`}>
