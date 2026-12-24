@@ -4,99 +4,69 @@ import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useTranslations, useLocale } from "next-intl";
-import {
-  LayoutDashboard, Activity, MapPin, BarChart3, FileText, ArrowLeft, Menu, X,
-} from "lucide-react";
+import { Activity, ArrowLeft, BarChart3, FileText, Home, Map, Menu, MessageCircle, X, type LucideIcon } from "lucide-react";
+import { SOLUTIONS } from "@/components/demo/solutions/meta";
+import { waLink } from "@/lib/whatsapp";
+
+const ITEM = "flex min-h-11 w-full items-center gap-2.5 rounded-md px-2.5 text-sm transition-colors focus-visible:outline-2 focus-visible:outline-primary-700 md:min-h-9";
 
 export default function DemoLayout({ children }: { children: React.ReactNode }) {
-  const t = useTranslations("dashboard");
+  const t = useTranslations("demo");
+  const services = useTranslations("servicios").raw("items") as { title: string }[];
   const locale = useLocale();
   const pathname = usePathname();
-  const [sidebarOpen, setSidebarOpen] = useState(false);
-
+  const [open, setOpen] = useState(false);
   const base = `/${locale}/dashboard/demo`;
-  const navLinks = [
-    { label: t("overview"), href: base, icon: LayoutDashboard },
-    { label: t("monitor"), href: `${base}/monitor`, icon: Activity },
-    { label: t("events"), href: `${base}/events`, icon: MapPin },
-    { label: t("analytics"), href: `${base}/analytics`, icon: BarChart3 },
-    { label: t("reports"), href: `${base}/reports`, icon: FileText },
-  ];
 
-  function isActive(href: string) {
-    return href === base ? pathname === base : pathname.startsWith(href);
-  }
-
-  const sidebarContent = (
-    <div className="flex h-full flex-col justify-between">
-      <div>
-        <div className="flex items-center gap-2 px-6 py-6">
-          <span className="h-3 w-3 rounded-full bg-primary" />
-          <span className="text-lg font-bold font-heading text-white">Automatika</span>
-        </div>
-        <nav className="mt-4 flex flex-col gap-1 px-3">
-          {navLinks.map((link) => {
-            const Icon = link.icon;
-            const active = isActive(link.href);
-            return (
-              <Link
-                key={link.href}
-                href={link.href}
-                onClick={() => setSidebarOpen(false)}
-                className={`flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium transition-colors ${
-                  active
-                    ? "bg-primary text-white"
-                    : "text-neutral-300 hover:bg-neutral-800 hover:text-white"
-                }`}
-              >
-                <Icon className="h-5 w-5" />
-                {link.label}
-              </Link>
-            );
-          })}
-        </nav>
-      </div>
-      <div className="px-3 pb-6">
-        <div className="border-t border-neutral-800 my-4" />
-        <Link
-          href={`/${locale}`}
-          className="flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium text-neutral-300 transition-colors hover:bg-neutral-800 hover:text-white"
-        >
-          <ArrowLeft className="h-5 w-5" />
-          {t("backToSite")}
-        </Link>
-      </div>
-    </div>
-  );
+  const link = (href: string, label: string, Icon: LucideIcon) => {
+    const active = pathname === href;
+    return (
+      <Link key={href} href={href} onClick={() => setOpen(false)} aria-current={active ? "page" : undefined} className={`${ITEM} ${active ? "bg-neutral-200/70 font-medium text-neutral-900" : "text-neutral-700 hover:bg-neutral-100"}`}>
+        <Icon className={`h-4 w-4 flex-none ${active ? "text-primary-700" : "text-neutral-500"}`} aria-hidden="true" />
+        <span className="py-1 leading-snug">{label}</span>
+      </Link>
+    );
+  };
+  const group = (label: string) => <p className="mb-1 mt-5 px-2.5 text-xs font-medium text-neutral-500">{label}</p>;
 
   return (
-    <div className="min-h-screen bg-neutral-50">
-      <aside className="fixed inset-y-0 left-0 z-30 hidden w-60 bg-gradient-to-b from-neutral-900 to-[#0a0f1a] text-white md:block">
-        {sidebarContent}
-      </aside>
-      {sidebarOpen && (
-        <div className="fixed inset-0 z-40 bg-black/50 md:hidden" onClick={() => setSidebarOpen(false)} />
-      )}
-      <aside
-        className={`fixed inset-y-0 left-0 z-50 w-60 bg-gradient-to-b from-neutral-900 to-[#0a0f1a] text-white transition-transform duration-300 md:hidden ${
-          sidebarOpen ? "translate-x-0" : "-translate-x-full"
-        }`}
-      >
-        <div className="flex justify-end px-4 pt-4">
-          <button onClick={() => setSidebarOpen(false)} className="rounded-xl p-1 text-neutral-300 hover:bg-neutral-800 hover:text-white">
+    <div className="min-h-screen bg-white">
+      <header className="sticky top-0 z-30 flex items-center gap-3 border-b border-neutral-200 bg-white px-4 py-2 md:hidden">
+        <button type="button" onClick={() => setOpen(true)} aria-expanded={open} aria-label={t("nav.open")} className="flex h-11 w-11 cursor-pointer items-center justify-center rounded-md hover:bg-neutral-100">
+          <Menu className="h-5 w-5" />
+        </button>
+        <span className="font-heading font-bold text-neutral-900">Automatika<span className="text-primary">.</span></span>
+      </header>
+      {open && <div className="fixed inset-0 z-40 bg-black/40 md:hidden" onClick={() => setOpen(false)} />}
+      <aside className={`fixed inset-y-0 left-0 z-50 w-64 overflow-y-auto border-r border-neutral-200 bg-neutral-50 p-3 md:visible md:translate-x-0 ${open ? "visible translate-x-0" : "invisible -translate-x-full"}`}>
+        <div className="mb-3 flex items-center justify-between px-2.5">
+          <span className="font-heading text-lg font-bold text-neutral-900">Automatika<span className="text-primary">.</span></span>
+          <button type="button" onClick={() => setOpen(false)} aria-label={t("nav.close")} className="flex h-11 w-11 cursor-pointer items-center justify-center rounded-md hover:bg-neutral-100 md:hidden">
             <X className="h-5 w-5" />
           </button>
         </div>
-        {sidebarContent}
-      </aside>
-      <main className="min-h-screen md:ml-60">
-        <div className="flex items-center gap-3 px-4 pt-4 md:hidden">
-          <button onClick={() => setSidebarOpen(true)} className="rounded-xl border border-neutral-200 bg-white p-2 shadow-sm">
-            <Menu className="h-5 w-5 text-neutral-700" />
-          </button>
-          <span className="text-lg font-bold text-neutral-900">Automatika</span>
+        <nav aria-label={t("nav.label")}>
+          {link(base, t("nav.home"), Home)}
+          {group(t("nav.solutions"))}
+          {SOLUTIONS.map((s, i) => link(`${base}/soluciones/${s.slug}`, services[i].title, s.icon))}
+          {group(t("nav.panel"))}
+          {link(`${base}/monitor`, t("nav.monitor"), Activity)}
+          {link(`${base}/progress`, t("nav.progress"), Map)}
+          {link(`${base}/analytics`, t("nav.analytics"), BarChart3)}
+          {link(`${base}/reports`, t("nav.reports"), FileText)}
+        </nav>
+        <div className="mt-5 border-t border-neutral-200 pt-3">
+          <a href={waLink(t("waDemo"))} target="_blank" rel="noopener noreferrer" className={`${ITEM} text-neutral-700 hover:bg-neutral-100`}>
+            <MessageCircle className="h-4 w-4 text-primary-700" aria-hidden="true" /> {t("nav.talk")}
+          </a>
+          <Link href={`/${locale}`} className={`${ITEM} text-neutral-700 hover:bg-neutral-100`}>
+            <ArrowLeft className="h-4 w-4 text-neutral-500" aria-hidden="true" /> {t("nav.back")}
+          </Link>
         </div>
-        <div className="p-8">{children}</div>
+      </aside>
+      <main className="md:ml-64">
+        <p className="border-b border-neutral-100 px-5 py-2 text-xs text-neutral-500 sm:px-10">{t("banner")}</p>
+        <div className="mx-auto max-w-4xl px-5 py-8 sm:px-10 sm:py-12">{children}</div>
       </main>
     </div>
   );

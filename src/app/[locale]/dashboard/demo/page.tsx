@@ -1,125 +1,39 @@
 "use client";
 
-import { useTranslations } from "next-intl";
-import { LayoutDashboard, CheckCircle, PauseCircle, AlertCircle } from "lucide-react";
+import Link from "next/link";
+import { useLocale, useTranslations } from "next-intl";
+import { ChevronRight, Home } from "lucide-react";
+import { Block, Page, Stats } from "@/components/demo/ui";
+import { SOLUTIONS } from "@/components/demo/solutions/meta";
 
-const kpis = [
-  {
-    key: "total" as const,
-    value: "12",
-    iconBg: "bg-primary/10",
-    iconColor: "text-primary",
-    Icon: LayoutDashboard,
-  },
-  {
-    key: "active" as const,
-    value: "9",
-    iconBg: "bg-green-100",
-    iconColor: "text-green-600",
-    Icon: CheckCircle,
-  },
-  {
-    key: "paused" as const,
-    value: "2",
-    iconBg: "bg-yellow-100",
-    iconColor: "text-yellow-600",
-    Icon: PauseCircle,
-  },
-  {
-    key: "errors" as const,
-    value: "1",
-    iconBg: "bg-red-100",
-    iconColor: "text-red-600",
-    Icon: AlertCircle,
-  },
-];
-
-const recentRows = [
-  { name: "CRM Sync", time: "2 min ago", status: "active" },
-  { name: "Email Flow", time: "1h ago", status: "active" },
-  { name: "Invoice Bot", time: "3h ago", status: "paused" },
-  { name: "Report Gen", time: "5h ago", status: "active" },
-  { name: "Data Backup", time: "12h ago", status: "error" },
-];
-
-function statusBadge(status: string) {
-  const map: Record<string, string> = {
-    active: "bg-green-100 text-green-700",
-    paused: "bg-yellow-100 text-yellow-700",
-    error: "bg-red-100 text-red-700",
-  };
-  return map[status] ?? "bg-neutral-100 text-neutral-700";
-}
-
-export default function DashboardOverviewPage() {
-  const t = useTranslations("dashboard");
+export default function DemoHome() {
+  const t = useTranslations("demo");
+  const locale = useLocale();
+  const services = useTranslations("servicios").raw("items") as { title: string }[];
+  const kpis = t.raw("home.kpis") as string[];
 
   return (
-    <div>
-      <h1 className="mb-6 text-3xl font-bold font-heading text-neutral-900">
-        {t("overview")}
-      </h1>
-
-      {/* KPI cards */}
-      <div className="grid grid-cols-2 gap-6 lg:grid-cols-4">
-        {kpis.map((kpi) => {
-          const Icon = kpi.Icon;
-          return (
-            <div
-              key={kpi.key}
-              className="rounded-2xl border border-neutral-200 bg-white p-6 shadow-sm hover:shadow-md transition-shadow duration-300"
-            >
-              <div
-                className={`mb-4 flex h-14 w-14 items-center justify-center rounded-full ${kpi.iconBg}`}
-              >
-                <Icon className={`h-6 w-6 ${kpi.iconColor}`} />
-              </div>
-              <p className="text-sm text-neutral-500">{t(kpi.key)}</p>
-              <p className="text-4xl font-bold text-neutral-900">{kpi.value}</p>
-            </div>
-          );
-        })}
-      </div>
-
-      {/* Recent Activity */}
-      <h2 className="mb-4 mt-10 text-xl font-semibold font-heading text-neutral-900">
-        {t("recentActivity")}
-      </h2>
-
-      <div className="overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-sm">
-        <table className="w-full text-left text-sm">
-          <thead>
-            <tr className="border-b border-neutral-200 bg-primary-50">
-              <th className="px-6 py-3 font-medium text-neutral-500">
-                {t("name")}
-              </th>
-              <th className="px-6 py-3 font-medium text-neutral-500">
-                {t("lastRun")}
-              </th>
-              <th className="px-6 py-3 font-medium text-neutral-500">
-                {t("status")}
-              </th>
-            </tr>
-          </thead>
-          <tbody className="divide-y divide-neutral-200">
-            {recentRows.map((row) => (
-              <tr key={row.name} className="hover:bg-neutral-50">
-                <td className="px-6 py-4 font-medium text-neutral-900">
-                  {row.name}
-                </td>
-                <td className="px-6 py-4 text-neutral-500">{row.time}</td>
-                <td className="px-6 py-4">
-                  <span
-                    className={`inline-block rounded-full px-3 py-1 text-xs font-semibold capitalize ${statusBadge(row.status)}`}
-                  >
-                    {row.status}
-                  </span>
-                </td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
-    </div>
+    <Page icon={Home} title={t("home.title")} lead={t("home.lead")}>
+      <Block title={t("nav.solutions")}>
+        <ul>
+          {SOLUTIONS.map(({ slug, icon: Icon }, i) => (
+            <li key={slug}>
+              <Link href={`/${locale}/dashboard/demo/soluciones/${slug}`} className="group flex items-center gap-3 border-b border-neutral-100 px-1 py-3 hover:bg-neutral-50">
+                <Icon className="h-5 w-5 flex-none text-primary-700" aria-hidden="true" />
+                <span className="min-w-0 flex-1">
+                  <span className="block font-medium text-neutral-900">{services[i].title}</span>
+                  <span className="block text-sm text-neutral-500">{t(`${slug}.problem`)}</span>
+                </span>
+                <ChevronRight className="h-4 w-4 flex-none text-neutral-300 group-hover:text-primary-700" aria-hidden="true" />
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </Block>
+      <Block title={t("home.month")}>
+        <Stats items={[["42 h", kpis[0]], [9, kpis[1]], [1284, kpis[2]], [1, kpis[3]]]} />
+        <p className="mt-2 text-sm text-neutral-500">{t("example")}</p>
+      </Block>
+    </Page>
   );
 }

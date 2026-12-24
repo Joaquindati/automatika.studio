@@ -419,64 +419,7 @@
     "or": "o",
     "demoBtn": "Dashboard de Ejemplo",
     "comingSoon": "Próximamente",
-    "overview": "Resumen",
-    "monitor": "Monitor",
-    "progress": "Progreso",
-    "analytics": "Analítica",
-    "reports": "Reportes",
-    "backToSite": "Volver al sitio",
-    "total": "Total",
-    "active": "Activos",
-    "paused": "Pausados",
-    "errors": "Errores",
-    "recentActivity": "Actividad Reciente",
-    "status": "Estado",
-    "name": "Nombre",
-    "lastRun": "Última Ejecución",
-    "state": "Estado",
-    "discovery": "Descubrimiento",
-    "build": "Construcción",
-    "launch": "Lanzamiento",
-    "optimize": "Optimización",
-    "projectProgress": "Progreso del Proyecto",
-    "completed": "Completado",
-    "inProgress": "En Progreso",
-    "upcoming": "Próximo",
-    "deliverables": "Entregables",
-    "efficiency": "Eficiencia",
-    "timeSaved": "Tiempo Ahorrado",
-    "roi": "ROI",
-    "successRate": "Tasa de Éxito",
-    "monthlyReport": "Reporte Mensual",
-    "weeklySummary": "Resumen Semanal",
-    "customExport": "Exportación Custom",
-    "download": "Descargar",
-    "send": "Enviar",
-    "lastSent": "Último envío",
-    "daysAgo": "días atrás",
-    "events": "Eventos",
-    "eventsNearYou": "Eventos cerca tuyo",
-    "eventsDescription": "Descubrí eventos de automatización e IA cerca de tu ubicación",
-    "loadingLocation": "Detectando ubicación...",
-    "locationDenied": "Ubicación no disponible. Mostrando ubicación por defecto.",
-    "upcomingEvents": "Próximos eventos",
-    "viewOnMap": "Ver en mapa",
-    "workshop": "Workshop",
-    "meetup": "Meetup",
-    "conference": "Conferencia",
-    "webinar": "Webinar",
-    "event1": "Workshop de Automatización con IA",
-    "event2": "Meetup de No-Code & Automation",
-    "event3": "Conferencia de Transformación Digital",
-    "event4": "Webinar: Integraciones API Avanzadas",
-    "event5": "Workshop de Dashboards en Tiempo Real",
-    "event6": "Meetup de Data Engineering",
-    "event7": "Conferencia de Business Intelligence",
-    "event8": "Workshop de Workflow Optimization",
-    "locationPromptTitle": "Ver eventos cerca tuyo",
-    "locationPromptDescription": "Tu ubicación solo se usa para centrar el mapa y nunca se almacena ni envía a nuestros servidores.",
-    "enableLocation": "Activar ubicación",
-    "skipLocation": "Omitir"
+    "backToSite": "Volver al sitio"
   },
   "metadata": {
     "title": "Automatika | Automatización con acompañamiento para pymes",
@@ -674,6 +617,448 @@
           ]
         }
       ]
+    }
+  },
+  "demo": {
+    "banner": "Demo con datos de ejemplo de una distribuidora ficticia. Nada se guarda ni se envía.",
+    "compare": "Comparar",
+    "today": "Hoy",
+    "withUs": "Con Automatika",
+    "example": "Cifras de ejemplo, no resultados de un cliente.",
+    "cta": "Quiero resolver esto",
+    "waMessage": "Hola, vi la demo y quiero resolver esto en mi empresa: {service}.",
+    "waDemo": "Hola, vi la demo de Automatika y quiero agendar una charla.",
+    "nav": {
+      "label": "Demo",
+      "open": "Abrir menú",
+      "close": "Cerrar menú",
+      "home": "Inicio",
+      "solutions": "Problemas que resolvemos",
+      "panel": "Tu panel",
+      "monitor": "Automatizaciones",
+      "progress": "Proyecto",
+      "analytics": "Resultados",
+      "reports": "Reportes",
+      "talk": "Agendar una charla",
+      "back": "Volver al sitio"
+    },
+    "home": {
+      "title": "¿Qué te está sacando horas?",
+      "lead": "Elegí un problema y mirá cómo se trabaja hoy y cómo queda resuelto.",
+      "month": "Este mes en la empresa de ejemplo",
+      "kpis": [
+        "horas ahorradas",
+        "automatizaciones activas",
+        "tareas hechas solas",
+        "con error"
+      ]
+    },
+    "whatsapp": {
+      "problem": "Los mensajes esperan horas y los pedidos se pierden en el chat.",
+      "saving": "Respuesta en segundos, también fuera de horario.",
+      "todayTitle": "Mensajes sin responder",
+      "head": [
+        "Cliente",
+        "Mensaje",
+        "Esperando"
+      ],
+      "inbox": "Bandeja",
+      "answered": "Respondido",
+      "withPerson": "Con una persona",
+      "handoff": "Derivar a una persona",
+      "handoffDone": "Se avisó al equipo con el historial completo (simulado).",
+      "chats": [
+        {
+          "name": "Almacén Norte",
+          "wait": "3 h",
+          "msg": "Hola, ¿tienen 12 cajas de aceite para mañana?",
+          "reply": "¡Hola! Sí, hay stock. Te reservo 12 cajas para entrega mañana por la mañana. ¿Confirmás?",
+          "fact": "Cliente frecuente. Último pedido hace 9 días."
+        },
+        {
+          "name": "Kiosco Centro",
+          "wait": "5 h",
+          "msg": "¿Me pasan la lista de precios?",
+          "reply": "¡Claro! Te mando la lista vigente. Si querés, armo el pedido con lo que llevaste el mes pasado.",
+          "fact": "Compra cada dos semanas."
+        },
+        {
+          "name": "Bar La Esquina",
+          "wait": "1 día",
+          "msg": "No me llegó la factura del pedido.",
+          "reply": "Ya te la reenvié a tu correo. Es la factura 0231, por el pedido del lunes.",
+          "fact": "Tiene una factura por vencer."
+        }
+      ]
+    },
+    "pedidos": {
+      "problem": "El mismo pedido se carga varias veces y el stock no coincide.",
+      "saving": "Cada pedido se carga una sola vez.",
+      "todayTitle": "El pedido #318, cargado tres veces",
+      "head": [
+        "Dónde",
+        "Cantidad",
+        "Quién lo cargó"
+      ],
+      "copies": [
+        [
+          "Planilla de ventas",
+          "12",
+          "Vendedor"
+        ],
+        [
+          "Sistema de depósito",
+          "10",
+          "Depósito"
+        ],
+        [
+          "Facturación",
+          "12",
+          "Administración"
+        ]
+      ],
+      "mismatch": "No coinciden: el depósito va a preparar 10",
+      "board": "Tablero de pedidos",
+      "stages": [
+        "Nuevo",
+        "Preparando",
+        "Despachado"
+      ],
+      "move": "Pasar a {stage}",
+      "prepared": "Pedido #{id}: se descontaron {qty} unidades y la factura quedó lista para revisar.",
+      "shipped": "Pedido #{id} despachado. Se avisó al cliente (simulado).",
+      "clients": [
+        "Almacén Norte",
+        "Kiosco Centro",
+        "Bar La Esquina"
+      ],
+      "products": [
+        "Aceite (caja)",
+        "Harina (bolsa)",
+        "Azúcar (bolsa)"
+      ],
+      "stock": "Stock",
+      "stockHead": [
+        "Producto",
+        "Disponible",
+        "Estado"
+      ],
+      "low": "Reponer",
+      "fine": "Bien"
+    },
+    "cobranzas": {
+      "problem": "Las facturas salen tarde, nadie sigue los cobros y el banco se concilia a mano.",
+      "saving": "Recordatorios y conciliación sin perseguir a nadie.",
+      "title": "Facturas",
+      "todayTitle": "Planilla de cobranzas",
+      "head": [
+        "Factura",
+        "Importe",
+        "Vence",
+        "Estado"
+      ],
+      "invoices": [
+        {
+          "n": "0231",
+          "client": "Bar La Esquina",
+          "amount": "$ 145.000",
+          "due": "en 2 días",
+          "late": false
+        },
+        {
+          "n": "0228",
+          "client": "Kiosco Centro",
+          "amount": "$ 86.500",
+          "due": "hace 12 días",
+          "late": true
+        },
+        {
+          "n": "0224",
+          "client": "Almacén Norte",
+          "amount": "$ 212.000",
+          "due": "hace 20 días",
+          "late": true
+        }
+      ],
+      "nobody": "Vencida, sin aviso",
+      "unknown": "Sin confirmar",
+      "bankToday": "Para saber si se cobró, alguien revisa el extracto del banco línea por línea.",
+      "paid": "Cobrada",
+      "reminded": "Recordatorio enviado",
+      "onTime": "Al día",
+      "remind": "Enviar recordatorio",
+      "sent": "Recordatorio a {client} enviado (simulado).",
+      "bank": "Movimientos del banco",
+      "transfer": "Transferencia de {amount} de {client}",
+      "match": "Conciliar con la {n}",
+      "matched": "Conciliado",
+      "matchedNote": "La factura {n} quedó cobrada."
+    },
+    "reportes": {
+      "problem": "Los reportes se arman a mano y llegan cuando ya no sirven.",
+      "saving": "Los números listos cada mañana.",
+      "todayTitle": "La carpeta de reportes",
+      "head": [
+        "Archivo",
+        "Última edición"
+      ],
+      "files": [
+        [
+          "informe_ventas_v7_FINAL.xlsx",
+          "hace 23 días"
+        ],
+        [
+          "informe_ventas_v7_FINAL_corregido.xlsx",
+          "hace 22 días"
+        ],
+        [
+          "stock_copia_de_Juan.xlsx",
+          "hace 2 meses"
+        ]
+      ],
+      "todayNote": "Armar el informe del mes lleva dos días y nadie sabe cuál es la versión buena.",
+      "periods": [
+        "Esta semana",
+        "Este mes"
+      ],
+      "kpis": [
+        "ventas",
+        "pedidos",
+        "ticket promedio",
+        "margen"
+      ],
+      "bySeller": "Pedidos por vendedor",
+      "sellers": [
+        "Laura",
+        "Martín",
+        "Sofía",
+        "Diego"
+      ],
+      "ask": "¿Qué cambió?",
+      "answers": [
+        "Las ventas de la semana vienen de más pedidos chicos. Sofía bajó porque dos clientes grandes no compraron todavía.",
+        "El mes creció en pedidos pero el margen cayó dos puntos: subió el costo del aceite y el precio no se actualizó."
+      ]
+    },
+    "integraciones": {
+      "problem": "La tienda, el CRM, la gestión y las planillas no se hablan.",
+      "saving": "Una venta se registra en todos lados al mismo tiempo.",
+      "todayTitle": "El mismo cliente en cada sistema",
+      "head": [
+        "Sistema",
+        "Qué dice",
+        "Cómo se actualiza"
+      ],
+      "today": [
+        [
+          "Tienda online",
+          "Pedido pago",
+          "Solo"
+        ],
+        [
+          "Sistema de gestión",
+          "Sin el pedido",
+          "A mano, a fin de día"
+        ],
+        [
+          "CRM",
+          "Sin compras este mes",
+          "Cuando alguien se acuerda"
+        ],
+        [
+          "Planilla de reparto",
+          "Otra dirección",
+          "Copiando y pegando"
+        ]
+      ],
+      "simulate": "Simular una venta",
+      "done": "La venta llegó a los cuatro sistemas (simulado).",
+      "flow": "Recorrido de una venta",
+      "waiting": "Esperando una venta",
+      "steps": [
+        {
+          "tool": "Tienda online",
+          "done": "Entra el pedido pago."
+        },
+        {
+          "tool": "Sistema de gestión",
+          "done": "Descuenta stock y prepara la factura."
+        },
+        {
+          "tool": "CRM",
+          "done": "Actualiza el historial del cliente."
+        },
+        {
+          "tool": "Planilla de reparto",
+          "done": "Agrega la entrega con la dirección correcta."
+        }
+      ]
+    },
+    "administracion": {
+      "problem": "Mails, documentos, altas y recordatorios que alguien hace a mano.",
+      "saving": "La persona revisa y aprueba en vez de tipear.",
+      "todayTitle": "Tareas de todos los días",
+      "head": [
+        "Tarea",
+        "Tiempo por día"
+      ],
+      "chores": [
+        [
+          "Cargar facturas de proveedores",
+          "50 min"
+        ],
+        [
+          "Dar de alta clientes nuevos",
+          "20 min"
+        ],
+        [
+          "Recordar vencimientos por mail",
+          "30 min"
+        ],
+        [
+          "Ordenar adjuntos en carpetas",
+          "25 min"
+        ]
+      ],
+      "inbox": "Documento recibido",
+      "file": "factura_proveedor.pdf",
+      "process": "Procesar",
+      "review": "Para revisar",
+      "approve": "Aprobar",
+      "approved": "Aprobado",
+      "fields": [
+        [
+          "Proveedor",
+          "Molinos del Sur"
+        ],
+        [
+          "Número",
+          "A-0004-00012877"
+        ],
+        [
+          "Total",
+          "$ 384.200"
+        ],
+        [
+          "Vence",
+          "en 15 días"
+        ]
+      ],
+      "saved": "Cargada en el sistema, archivada y con el vencimiento agendado (simulado).",
+      "automations": "Automatizaciones",
+      "rules": [
+        "Guardar cada adjunto en la carpeta del cliente",
+        "Avisar tres días antes de un vencimiento",
+        "Dar de alta al cliente desde el formulario"
+      ],
+      "active": "Activa",
+      "off": "Apagada",
+      "turnOn": "Prender",
+      "turnOff": "Apagar"
+    },
+    "monitor": {
+      "title": "Automatizaciones",
+      "lead": "Qué está corriendo y qué necesita atención.",
+      "all": "Todas",
+      "states": [
+        "Activa",
+        "Pausada",
+        "Con error"
+      ],
+      "head": [
+        "Automatización",
+        "Última ejecución",
+        "Estado"
+      ],
+      "rows": [
+        [
+          "Pedidos por WhatsApp",
+          "hace 2 min"
+        ],
+        [
+          "Carga de pedidos en gestión",
+          "hace 1 h"
+        ],
+        [
+          "Recordatorios de cobro",
+          "hace 3 h"
+        ],
+        [
+          "Reporte diario",
+          "hace 5 h"
+        ],
+        [
+          "Copia de respaldo",
+          "hace 12 h"
+        ]
+      ]
+    },
+    "progress": {
+      "title": "Proyecto",
+      "lead": "En qué etapa está la implementación y qué viene después.",
+      "stages": "Etapas",
+      "head": [
+        "Etapa",
+        "Cuándo",
+        "Estado"
+      ],
+      "states": [
+        "Listo",
+        "En curso",
+        "Próximo"
+      ],
+      "deliverablesTitle": "Entregables",
+      "deliverablesHead": [
+        "Entregable",
+        "Estado"
+      ],
+      "deliverables": [
+        "Mapa de procesos",
+        "Conexión de herramientas",
+        "Pruebas con tu equipo",
+        "Ajustes del primer mes"
+      ]
+    },
+    "analytics": {
+      "title": "Resultados",
+      "lead": "Cuánto tiempo se ahorra y con qué.",
+      "kpis": [
+        "ahorradas este mes",
+        "tareas hechas solas",
+        "ejecuciones sin error",
+        "con error"
+      ],
+      "byMonth": "Horas ahorradas por mes",
+      "byAutomation": "Horas ahorradas este mes por automatización"
+    },
+    "reports": {
+      "title": "Reportes",
+      "lead": "Llegan solos por mail, o los pedís cuando quieras.",
+      "head": [
+        "Reporte",
+        "Formato",
+        "Último envío",
+        "Acción"
+      ],
+      "rows": [
+        [
+          "Reporte mensual",
+          "PDF",
+          "hace 2 días"
+        ],
+        [
+          "Resumen semanal",
+          "Planilla",
+          "hace 5 días"
+        ],
+        [
+          "Ventas del día",
+          "Correo",
+          "ayer"
+        ]
+      ],
+      "send": "Enviar",
+      "sent": "«{name}» enviado a tu correo (simulado)."
     }
   }
 }

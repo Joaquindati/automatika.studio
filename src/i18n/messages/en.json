@@ -419,64 +419,7 @@
     "or": "or",
     "demoBtn": "Example Dashboard",
     "comingSoon": "Coming soon",
-    "overview": "Overview",
-    "monitor": "Monitor",
-    "progress": "Progress",
-    "analytics": "Analytics",
-    "reports": "Reports",
-    "backToSite": "Back to site",
-    "total": "Total",
-    "active": "Active",
-    "paused": "Paused",
-    "errors": "Errors",
-    "recentActivity": "Recent Activity",
-    "status": "Status",
-    "name": "Name",
-    "lastRun": "Last Run",
-    "state": "State",
-    "discovery": "Discovery",
-    "build": "Build",
-    "launch": "Launch",
-    "optimize": "Optimize",
-    "projectProgress": "Project Progress",
-    "completed": "Completed",
-    "inProgress": "In Progress",
-    "upcoming": "Upcoming",
-    "deliverables": "Deliverables",
-    "efficiency": "Efficiency",
-    "timeSaved": "Time Saved",
-    "roi": "ROI",
-    "successRate": "Success Rate",
-    "monthlyReport": "Monthly Report",
-    "weeklySummary": "Weekly Summary",
-    "customExport": "Custom Export",
-    "download": "Download",
-    "send": "Send",
-    "lastSent": "Last sent",
-    "daysAgo": "days ago",
-    "events": "Events",
-    "eventsNearYou": "Events near you",
-    "eventsDescription": "Discover automation and AI events near your location",
-    "loadingLocation": "Detecting location...",
-    "locationDenied": "Location unavailable. Showing default location.",
-    "upcomingEvents": "Upcoming events",
-    "viewOnMap": "View on map",
-    "workshop": "Workshop",
-    "meetup": "Meetup",
-    "conference": "Conference",
-    "webinar": "Webinar",
-    "event1": "AI Automation Workshop",
-    "event2": "No-Code & Automation Meetup",
-    "event3": "Digital Transformation Conference",
-    "event4": "Webinar: Advanced API Integrations",
-    "event5": "Real-Time Dashboards Workshop",
-    "event6": "Data Engineering Meetup",
-    "event7": "Business Intelligence Conference",
-    "event8": "Workflow Optimization Workshop",
-    "locationPromptTitle": "See events near you",
-    "locationPromptDescription": "Your location is only used to center the map and is never stored or sent to our servers.",
-    "enableLocation": "Enable Location",
-    "skipLocation": "Skip"
+    "backToSite": "Back to site"
   },
   "metadata": {
     "title": "Automatika | Automation with hands-on support for SMBs",
@@ -674,6 +617,448 @@
           ]
         }
       ]
+    }
+  },
+  "demo": {
+    "banner": "Demo with sample data from a made-up distributor. Nothing is saved or sent.",
+    "compare": "Compare",
+    "today": "Today",
+    "withUs": "With Automatika",
+    "example": "Sample figures, not results from a client.",
+    "cta": "I want to fix this",
+    "waMessage": "Hi, I saw the demo and want to fix this in my company: {service}.",
+    "waDemo": "Hi, I saw the Automatika demo and want to book a call.",
+    "nav": {
+      "label": "Demo",
+      "open": "Open menu",
+      "close": "Close menu",
+      "home": "Home",
+      "solutions": "Problems we solve",
+      "panel": "Your panel",
+      "monitor": "Automations",
+      "progress": "Project",
+      "analytics": "Results",
+      "reports": "Reports",
+      "talk": "Book a call",
+      "back": "Back to site"
+    },
+    "home": {
+      "title": "What is eating up your hours?",
+      "lead": "Pick a problem and compare how it works today with how it works once solved.",
+      "month": "This month at the sample company",
+      "kpis": [
+        "hours saved",
+        "active automations",
+        "tasks done automatically",
+        "with errors"
+      ]
+    },
+    "whatsapp": {
+      "problem": "Messages wait for hours and orders get lost in the chat.",
+      "saving": "Replies in seconds, after hours too.",
+      "todayTitle": "Unanswered messages",
+      "head": [
+        "Customer",
+        "Message",
+        "Waiting"
+      ],
+      "inbox": "Inbox",
+      "answered": "Answered",
+      "withPerson": "With a person",
+      "handoff": "Hand off to a person",
+      "handoffDone": "The team was notified with the full history (simulated).",
+      "chats": [
+        {
+          "name": "North Grocery",
+          "wait": "3 h",
+          "msg": "Hi, do you have 12 boxes of oil for tomorrow?",
+          "reply": "Hi! Yes, they are in stock. I can reserve 12 boxes for delivery tomorrow morning. Shall I confirm?",
+          "fact": "Regular customer. Last order 9 days ago."
+        },
+        {
+          "name": "Central Kiosk",
+          "wait": "5 h",
+          "msg": "Can you send me the price list?",
+          "reply": "Sure! Here is the current list. I can also build an order from what you bought last month.",
+          "fact": "Buys every two weeks."
+        },
+        {
+          "name": "Corner Bar",
+          "wait": "1 day",
+          "msg": "I never got the invoice for my order.",
+          "reply": "I just sent it to your email again. It is invoice 0231, for Monday's order.",
+          "fact": "Has an invoice about to fall due."
+        }
+      ]
+    },
+    "pedidos": {
+      "problem": "The same order is typed in several times and stock never matches.",
+      "saving": "Each order is entered only once.",
+      "todayTitle": "Order #318, typed in three times",
+      "head": [
+        "Where",
+        "Quantity",
+        "Entered by"
+      ],
+      "copies": [
+        [
+          "Sales spreadsheet",
+          "12",
+          "Sales rep"
+        ],
+        [
+          "Warehouse system",
+          "10",
+          "Warehouse"
+        ],
+        [
+          "Billing",
+          "12",
+          "Back office"
+        ]
+      ],
+      "mismatch": "They do not match: the warehouse will pack 10",
+      "board": "Order board",
+      "stages": [
+        "New",
+        "Packing",
+        "Shipped"
+      ],
+      "move": "Move to {stage}",
+      "prepared": "Order #{id}: {qty} units taken from stock and the invoice is ready for review.",
+      "shipped": "Order #{id} shipped. The customer was notified (simulated).",
+      "clients": [
+        "North Grocery",
+        "Central Kiosk",
+        "Corner Bar"
+      ],
+      "products": [
+        "Oil (box)",
+        "Flour (bag)",
+        "Sugar (bag)"
+      ],
+      "stock": "Stock",
+      "stockHead": [
+        "Product",
+        "Available",
+        "Status"
+      ],
+      "low": "Restock",
+      "fine": "Fine"
+    },
+    "cobranzas": {
+      "problem": "Invoices go out late, nobody chases payments and the bank is reconciled by hand.",
+      "saving": "Reminders and reconciliation without chasing anyone.",
+      "title": "Invoices",
+      "todayTitle": "Collections spreadsheet",
+      "head": [
+        "Invoice",
+        "Amount",
+        "Due",
+        "Status"
+      ],
+      "invoices": [
+        {
+          "n": "0231",
+          "client": "Corner Bar",
+          "amount": "$ 145,000",
+          "due": "in 2 days",
+          "late": false
+        },
+        {
+          "n": "0228",
+          "client": "Central Kiosk",
+          "amount": "$ 86,500",
+          "due": "12 days ago",
+          "late": true
+        },
+        {
+          "n": "0224",
+          "client": "North Grocery",
+          "amount": "$ 212,000",
+          "due": "20 days ago",
+          "late": true
+        }
+      ],
+      "nobody": "Overdue, no reminder",
+      "unknown": "Unconfirmed",
+      "bankToday": "To know if it was paid, someone reads the bank statement line by line.",
+      "paid": "Paid",
+      "reminded": "Reminder sent",
+      "onTime": "On time",
+      "remind": "Send reminder",
+      "sent": "Reminder to {client} sent (simulated).",
+      "bank": "Bank transactions",
+      "transfer": "Transfer of {amount} from {client}",
+      "match": "Match with {n}",
+      "matched": "Matched",
+      "matchedNote": "Invoice {n} is now paid."
+    },
+    "reportes": {
+      "problem": "Reports are built by hand and arrive too late to matter.",
+      "saving": "Numbers ready every morning.",
+      "todayTitle": "The reports folder",
+      "head": [
+        "File",
+        "Last edited"
+      ],
+      "files": [
+        [
+          "sales_report_v7_FINAL.xlsx",
+          "23 days ago"
+        ],
+        [
+          "sales_report_v7_FINAL_fixed.xlsx",
+          "22 days ago"
+        ],
+        [
+          "stock_copy_from_John.xlsx",
+          "2 months ago"
+        ]
+      ],
+      "todayNote": "The monthly report takes two days and nobody knows which version is right.",
+      "periods": [
+        "This week",
+        "This month"
+      ],
+      "kpis": [
+        "sales",
+        "orders",
+        "average order",
+        "margin"
+      ],
+      "bySeller": "Orders by sales rep",
+      "sellers": [
+        "Laura",
+        "Martin",
+        "Sophie",
+        "Diego"
+      ],
+      "ask": "What changed?",
+      "answers": [
+        "This week's sales come from more small orders. Sophie is down because two large customers have not bought yet.",
+        "Orders grew this month but margin fell two points: the cost of oil went up and the price was not updated."
+      ]
+    },
+    "integraciones": {
+      "problem": "The store, the CRM, the back office and the spreadsheets do not talk to each other.",
+      "saving": "A sale is recorded everywhere at once.",
+      "todayTitle": "The same customer in each system",
+      "head": [
+        "System",
+        "What it says",
+        "How it gets updated"
+      ],
+      "today": [
+        [
+          "Online store",
+          "Order paid",
+          "By itself"
+        ],
+        [
+          "Back office",
+          "Order missing",
+          "By hand, end of day"
+        ],
+        [
+          "CRM",
+          "No purchases this month",
+          "When someone remembers"
+        ],
+        [
+          "Delivery sheet",
+          "Different address",
+          "Copy and paste"
+        ]
+      ],
+      "simulate": "Simulate a sale",
+      "done": "The sale reached all four systems (simulated).",
+      "flow": "Path of a sale",
+      "waiting": "Waiting for a sale",
+      "steps": [
+        {
+          "tool": "Online store",
+          "done": "The paid order comes in."
+        },
+        {
+          "tool": "Back office",
+          "done": "Takes it from stock and prepares the invoice."
+        },
+        {
+          "tool": "CRM",
+          "done": "Updates the customer history."
+        },
+        {
+          "tool": "Delivery sheet",
+          "done": "Adds the delivery with the right address."
+        }
+      ]
+    },
+    "administracion": {
+      "problem": "Emails, documents, sign-ups and reminders that someone does by hand.",
+      "saving": "People review and approve instead of typing.",
+      "todayTitle": "Daily chores",
+      "head": [
+        "Task",
+        "Time per day"
+      ],
+      "chores": [
+        [
+          "Typing in supplier invoices",
+          "50 min"
+        ],
+        [
+          "Registering new customers",
+          "20 min"
+        ],
+        [
+          "Emailing due-date reminders",
+          "30 min"
+        ],
+        [
+          "Filing attachments",
+          "25 min"
+        ]
+      ],
+      "inbox": "Incoming document",
+      "file": "supplier_invoice.pdf",
+      "process": "Process",
+      "review": "To review",
+      "approve": "Approve",
+      "approved": "Approved",
+      "fields": [
+        [
+          "Supplier",
+          "Southern Mills"
+        ],
+        [
+          "Number",
+          "A-0004-00012877"
+        ],
+        [
+          "Total",
+          "$ 384,200"
+        ],
+        [
+          "Due",
+          "in 15 days"
+        ]
+      ],
+      "saved": "Entered, filed and due date scheduled (simulated).",
+      "automations": "Automations",
+      "rules": [
+        "File each attachment in the customer folder",
+        "Warn three days before a due date",
+        "Register the customer from the form"
+      ],
+      "active": "On",
+      "off": "Off",
+      "turnOn": "Turn on",
+      "turnOff": "Turn off"
+    },
+    "monitor": {
+      "title": "Automations",
+      "lead": "What is running and what needs attention.",
+      "all": "All",
+      "states": [
+        "Active",
+        "Paused",
+        "Error"
+      ],
+      "head": [
+        "Automation",
+        "Last run",
+        "Status"
+      ],
+      "rows": [
+        [
+          "WhatsApp orders",
+          "2 min ago"
+        ],
+        [
+          "Order entry to back office",
+          "1 h ago"
+        ],
+        [
+          "Payment reminders",
+          "3 h ago"
+        ],
+        [
+          "Daily report",
+          "5 h ago"
+        ],
+        [
+          "Backup",
+          "12 h ago"
+        ]
+      ]
+    },
+    "progress": {
+      "title": "Project",
+      "lead": "Where the rollout stands and what comes next.",
+      "stages": "Stages",
+      "head": [
+        "Stage",
+        "When",
+        "Status"
+      ],
+      "states": [
+        "Done",
+        "In progress",
+        "Upcoming"
+      ],
+      "deliverablesTitle": "Deliverables",
+      "deliverablesHead": [
+        "Deliverable",
+        "Status"
+      ],
+      "deliverables": [
+        "Process map",
+        "Tool connections",
+        "Tests with your team",
+        "First month adjustments"
+      ]
+    },
+    "analytics": {
+      "title": "Results",
+      "lead": "How much time is saved, and where.",
+      "kpis": [
+        "saved this month",
+        "tasks done automatically",
+        "runs without errors",
+        "with errors"
+      ],
+      "byMonth": "Hours saved per month",
+      "byAutomation": "Hours saved this month by automation"
+    },
+    "reports": {
+      "title": "Reports",
+      "lead": "They arrive by email on their own, or whenever you ask.",
+      "head": [
+        "Report",
+        "Format",
+        "Last sent",
+        "Action"
+      ],
+      "rows": [
+        [
+          "Monthly report",
+          "PDF",
+          "2 days ago"
+        ],
+        [
+          "Weekly summary",
+          "Spreadsheet",
+          "5 days ago"
+        ],
+        [
+          "Daily sales",
+          "Email",
+          "yesterday"
+        ]
+      ],
+      "send": "Send",
+      "sent": "“{name}” sent to your email (simulated)."
     }
   }
 }

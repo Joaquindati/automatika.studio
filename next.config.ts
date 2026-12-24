@@ -10,6 +10,10 @@ const nextConfig: NextConfig = {
   // durante un deploy. SOURCE_COMMIT lo pasa el workflow como build-arg.
   deploymentId: process.env.SOURCE_COMMIT || undefined,
   poweredByHeader: false,
+  async redirects() {
+    // «Eventos» salió de la demo.
+    return [{ source: "/:locale/dashboard/demo/events", destination: "/:locale/dashboard/demo", permanent: false }];
+  },
   images: {
     minimumCacheTTL: 60 * 60 * 24 * 30,
   },
